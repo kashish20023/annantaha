@@ -1,0 +1,44 @@
+{
+  "version": 4,
+  "routes": {
+    "/services/freight-forwarding": {},
+    "/services/warehousing": {},
+    "/services/transportation-distribution": {},
+    "/services/cold-chain": {},
+    "/services/courier-express": {},
+    "/services/reverse-logistics": {},
+    "/services/procurement": {},
+    "/services/vendor-management": {},
+    "/services/lubricant-logistics": {},
+    "/services/atm-movement": {},
+    "/industries/bfsi": {},
+    "/industries/pharma-healthcare": {},
+    "/industries/alcobev": {},
+    "/industries/fmcg": {},
+    "/industries/oil-gas": {},
+    "/industries/ecommerce-retail": {},
+    "/industries/automotive-engineering": {},
+    "/industries/agri-food": {}
+  },
+  "dynamicRoutes": {
+    "/services/[slug]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/services/[slug]",
+      "routeRegex": "^\\/services\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    },
+    "/industries/[slug]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/industries/[slug]",
+      "routeRegex": "^\\/industries\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
+  "notFoundRoutes": []
+}

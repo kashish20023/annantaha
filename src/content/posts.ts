@@ -1,0 +1,283 @@
+import type { Post } from "./types";
+
+export const posts: Post[] = [
+  {
+    slug: "how-end-to-end-logistics-services-improve-supply-chain-efficiency",
+    title: "How End-to-End Logistics Services Improve Supply Chain Efficiency",
+    tag: "Supply Chain",
+    date: "2026-11-18",
+    dateLabel: "18 November 2026",
+    read: "8 min read",
+    icon: "chain",
+    excerpt: "Most supply chains do not fail at any single step. They fail in the gaps between steps \u2014 and that is exactly what an end-to-end model removes.",
+    toc: [
+      ["the-real-cost", "Where fragmented logistics actually loses money"],
+      ["what-end-to-end-means", "What \u201cend-to-end\u201d actually means"],
+      ["six-ways", "Six ways it improves efficiency"],
+      ["when-it-makes-sense", "When it makes sense \u2014 and when it does not"],
+      ["how-to-evaluate", "How to evaluate a partner"],
+    ],
+    body: `<p>Ask most companies where their supply chain is inefficient and they will point at a line item: freight is too expensive, the warehouse is too slow, a vendor is unreliable. Those are usually symptoms. The underlying cost is rarely inside any single function — it accumulates in the handoffs between them.</p>
+
+<p>A purchase is placed by one team, freighted by a second, stored by a third and distributed by a fourth. Each is competent. None of them owns the outcome. That is the problem an end-to-end logistics model is designed to solve.</p>
+
+<h2 id="the-real-cost">Where fragmented logistics actually loses money</h2>
+
+<p>When the supply chain is split across several providers, the losses tend to show up in predictable places.</p>
+
+<p><strong>Information does not travel.</strong> The forwarder knows the container is delayed. The warehouse does not. Labour is rostered for an inbound that will not arrive, and the vehicles booked for onward distribution wait idle. Nobody made a mistake; the information simply had no route between two companies.</p>
+
+<p><strong>Nobody owns the exception.</strong> A damaged consignment sits between the transporter who says it was loaded correctly and the warehouse that says it arrived that way. With no single accountable party, the claim is argued rather than settled, and the cost is quietly absorbed.</p>
+
+<p><strong>Each handoff adds buffer.</strong> Every provider protects their own SLA by padding their estimate. Four providers, each adding a day of safety margin, produce a lead time four days longer than the work actually requires — and that lead time is funded by inventory sitting in your warehouse.</p>
+
+<p><strong>Decisions are made without their consequences.</strong> Procurement wins a better unit price from a distant supplier. The saving is real, and so is the additional freight, the longer lead time and the extra stock cover needed to absorb it. Because those costs land in a different budget, the decision looks successful on the only report anyone reads.</p>
+
+<blockquote><p>The most expensive inefficiencies in a supply chain are the ones no single department is measured on.</p></blockquote>
+
+<h2 id="what-end-to-end-means">What “end-to-end” actually means</h2>
+
+<p>The phrase gets used loosely, so it is worth being precise. An end-to-end logistics partner takes operational responsibility for the continuous chain from sourcing to final delivery — and for the reverse flow when goods come back. In practice that covers:</p>
+
+<ul>
+<li><strong>Procurement</strong> — sourcing, negotiation and purchase execution</li>
+<li><strong>Inbound movement</strong> — freight forwarding, customs and transport from supplier to facility</li>
+<li><strong>Storage</strong> — warehousing, inventory control and value-added handling</li>
+<li><strong>Outbound distribution</strong> — transportation and last-mile delivery to the customer</li>
+<li><strong>Reverse logistics</strong> — returns, repairs, recalls and disposal</li>
+<li><strong>Vendor management</strong> — oversight of the partners doing the work</li>
+</ul>
+
+<p>The distinction that matters is not the length of the service list. It is whether one party is accountable for the outcome across all of it. A company that sells you six services but runs them as six separate contracts with six separate contacts has not given you an end-to-end supply chain — it has given you the same fragmentation with a single logo on it.</p>
+
+<h2 id="six-ways">Six ways it improves efficiency</h2>
+
+<h3>1. The handoffs disappear</h3>
+<p>When the same operator controls inbound freight and the warehouse receiving it, a delayed container automatically re-plans the labour roster and the onward vehicle. No phone call is needed because there is no organisational boundary for the information to cross. This is the single largest source of recovered time in most consolidations.</p>
+
+<h3>2. Decisions carry their full cost</h3>
+<p>Under one accountable partner, a sourcing decision is evaluated on landed cost — unit price plus freight, duties, handling, lead time and the working capital tied up in the resulting inventory. Choices that look attractive on unit price and poor on landed cost get caught before the purchase order, not after.</p>
+
+<h3>3. Consolidation becomes possible</h3>
+<p>Shipments from several suppliers can be combined into a single movement; distribution to multiple customers can share a vehicle; storage can be positioned once rather than duplicated. None of this is available when each leg is contracted separately, because no single provider can see enough of the flow to find the overlap.</p>
+
+<h3>4. Buffers can be removed safely</h3>
+<p>Padding exists because of uncertainty at the handoffs. Remove the handoffs and the padding becomes unnecessary. Lead times compress, and because inventory exists largely to cover lead-time variability, working capital falls with it.</p>
+
+<h3>5. Exceptions are resolved instead of argued</h3>
+<p>One accountable party means a damage, shortage or delay has an owner from the moment it is reported. Claims are settled against a single evidence trail rather than negotiated between providers with competing interests.</p>
+
+<h3>6. Performance becomes measurable end to end</h3>
+<p>Fragmented chains produce fragmented data — four providers, four report formats, no comparable view. A single operator can report on cost per unit delivered, on-time performance and total lead time across the whole chain, which is the only level at which real improvement decisions can be made.</p>
+
+<h2 id="when-it-makes-sense">When it makes sense — and when it does not</h2>
+
+<p>End-to-end is not automatically the right answer, and it is worth being honest about that.</p>
+
+<p>It tends to pay off when your flow crosses several functions, when coordination overhead is consuming real management time, when you are growing into new geographies, or when your product carries handling requirements — temperature, regulatory, high value — that make a broken chain expensive.</p>
+
+<p>It is less compelling when your logistics genuinely is one simple leg, when you have deep in-house capability already performing well, or when a single specialist provider already handles your only meaningful complexity. Consolidating for its own sake adds nothing.</p>
+
+<p>There is also a legitimate concern about concentration. Putting the whole chain with one partner increases dependence on that partner. The mitigations are practical: contracted service levels with teeth, transparency into the sub-vendors actually performing the work, your data remaining portable, and exit terms agreed at the start rather than negotiated under pressure.</p>
+
+<h2 id="how-to-evaluate">How to evaluate a partner</h2>
+
+<p>If you are assessing an end-to-end provider, the questions that separate a real capability from a brochure are fairly specific:</p>
+
+<ul>
+<li><strong>Who is accountable?</strong> One named coordinator across every service, or one per service?</li>
+<li><strong>What is measured?</strong> Ask for the KPI set and the reporting format before you sign, not after.</li>
+<li><strong>How are exceptions handled?</strong> Ask for the escalation path and the response times attached to it.</li>
+<li><strong>What is actually in-house versus sub-contracted?</strong> Sub-contracting is normal; undisclosed sub-contracting is not.</li>
+<li><strong>Can they show the landed cost?</strong> A partner who can only quote freight rates is not operating end to end.</li>
+<li><strong>What does exit look like?</strong> A provider confident in their service will have a clean answer.</li>
+</ul>
+
+<p>The efficiency gain from an end-to-end model is not magic, and it is not primarily a rate negotiation. It comes from removing the structural gaps where time, information and accountability currently fall through — and from putting one party in a position to see the whole flow and act on it.</p>`,
+  },
+  {
+    slug: "the-role-of-warehousing-in-efficient-inventory-management",
+    title: "The Role of Warehousing in Efficient Inventory Management",
+    tag: "Warehousing",
+    date: "2026-10-28",
+    dateLabel: "28 October 2026",
+    read: "6 min read",
+    icon: "warehouse",
+    excerpt: "A warehouse is not a storage cost. It is the control point where your inventory data either becomes trustworthy or quietly stops being so.",
+    toc: [
+      ["more-than-storage", "A warehouse is a control point, not a cupboard"],
+      ["accuracy", "Why stock accuracy decides everything downstream"],
+      ["practices", "Five practices that separate good from bad"],
+      ["positioning", "Where you store matters as much as how"],
+    ],
+    body: `<p>Inventory is usually the largest current asset on a growing company's balance sheet, and the warehouse is where that asset is either controlled or lost. Yet warehousing is still routinely treated as a line item to minimise — a cost per square foot to be negotiated down, rather than an operation whose quality determines whether every downstream decision is made on real data.</p>
+
+<h2 id="more-than-storage">A warehouse is a control point, not a cupboard</h2>
+
+<p>Storage is the least interesting thing a warehouse does. The work that creates value is the verification at inbound, the discipline of putaway, the accuracy of picking and the correctness of what gets dispatched. Each of these is a control point where an error either gets caught or gets passed downstream, multiplied.</p>
+
+<p>Consider a receipt accepted without a count. The shortage enters the system as stock on hand. A sales order is confirmed against it. A customer is promised a date. The shortage is discovered at picking, three weeks later, by which point nobody can determine whether it was short-shipped, mis-delivered or taken. The original error cost nothing to prevent and a great deal to absorb.</p>
+
+<h2 id="accuracy">Why stock accuracy decides everything downstream</h2>
+
+<p>Every planning decision assumes the stock figure is real. Reorder points, production schedules, promotional commitments and delivery promises all rest on it. When accuracy degrades, the organisation adapts in expensive ways: buyers start ordering buffer stock they do not trust the system to tell them about, sales teams stop quoting availability, and someone starts walking to the warehouse to look.</p>
+
+<p>Once that happens, the inventory system has effectively been abandoned while continuing to cost money. Restoring trust takes far longer than maintaining it would have.</p>
+
+<blockquote><p>An inventory figure that is 92% accurate is not 92% useful. Once a team stops trusting it, it is worth approximately nothing.</p></blockquote>
+
+<h2 id="practices">Five practices that separate good from bad</h2>
+
+<h3>1. Verify at inbound, without exception</h3>
+<p>Count against the purchase order, inspect condition, and record damages or shortages with photographs at the moment of receipt. This is the only point at which a claim against a supplier or transporter is realistically winnable.</p>
+
+<h3>2. Bin by location, and keep the map honest</h3>
+<p>Every item has a defined location, and the location is recorded. Without this, picking depends on an individual's memory — which works until that person is on leave, and then produces a day of searching.</p>
+
+<h3>3. Cycle count continuously</h3>
+<p>Counting a slice of stock regularly beats an annual full stock-take comprehensively. Discrepancies surface within days, while the cause can still be reconstructed and fixed. An annual count tells you the gap exists, long after anyone can explain it.</p>
+
+<h3>4. Apply FIFO or FEFO deliberately</h3>
+<p>For anything with a shelf life or an expiry date, first-expiry-first-out is not optional. It needs to be enforced by the picking process and the physical layout, not left to the picker's discretion.</p>
+
+<h3>5. Separate what should not mix</h3>
+<p>Quarantine, damaged, returned and sellable stock need physical separation. Where returns sit in the same aisle as good stock, they will eventually ship to a customer.</p>
+
+<h2 id="positioning">Where you store matters as much as how</h2>
+
+<p>Network design is the strategic half of the question. One central warehouse minimises inventory holding but lengthens delivery times and raises outbound freight. Several regional locations shorten delivery and reduce outbound cost, but duplicate safety stock and add fixed overhead.</p>
+
+<p>The right answer depends on your delivery promise, your product value and your demand spread. A high-value, low-volume product with a seven-day delivery promise belongs in one place. A fast-moving consumer product competing on next-day availability does not.</p>
+
+<p>The practical approach for most growing businesses is to start with shared, pay-for-what-you-use space in each market, measure the real demand pattern for a few quarters, and only commit to dedicated space where the volume has proven stable. It costs slightly more per unit in the interim and avoids a far more expensive long-term commitment to the wrong footprint.</p>`,
+  },
+  {
+    slug: "why-cold-chain-logistics-is-essential-for-pharma-and-food",
+    title: "Why Cold Chain Logistics Is Essential for Pharma and Food",
+    tag: "Cold Chain",
+    date: "2026-10-09",
+    dateLabel: "09 October 2026",
+    read: "6 min read",
+    icon: "snowflake",
+    excerpt: "In cold chain, the product either stayed in range or it did not \u2014 and if you cannot prove which, everyone involved has to assume the worst.",
+    toc: [
+      ["what-breaks", "Where the chain actually breaks"],
+      ["pharma", "Pharmaceuticals: a patient-safety problem"],
+      ["food", "Food: shelf life as the currency"],
+      ["building", "What a reliable cold chain requires"],
+    ],
+    body: `<p>A temperature-controlled supply chain has an unusual property: a failure can be completely invisible. A consignment that spent four hours at the wrong temperature looks identical to one that did not. The packaging is intact, the quantity is right, the delivery was on time — and the product may be worthless.</p>
+
+<p>That is why cold chain logistics is defined by evidence as much as by refrigeration. Keeping product cold is the operational requirement. Proving it stayed cold is the commercial and regulatory one.</p>
+
+<h2 id="what-breaks">Where the chain actually breaks</h2>
+
+<p>Failures cluster at the transitions, not in the middle of a well-run reefer journey.</p>
+
+<ul>
+<li><strong>Loading into a warm vehicle.</strong> A reefer that has not been pre-cooled before loading undoes the chain in the first twenty minutes, before the unit can pull the temperature back down.</li>
+<li><strong>Extended dock time.</strong> Doors open on a loading bay in Indian summer conditions will move internal temperature faster than most teams expect.</li>
+<li><strong>Handover points.</strong> Transfers between vehicles, or into a facility that is not ready to receive, routinely leave product standing on a dock.</li>
+<li><strong>The last mile.</strong> The final delivery is often the least controlled leg — smaller vehicles, more stops, more door openings.</li>
+<li><strong>Power at destination.</strong> A correctly delivered consignment into a facility whose cold room failed overnight is still a loss.</li>
+</ul>
+
+<h2 id="pharma">Pharmaceuticals: a patient-safety problem</h2>
+
+<p>For medicines, biologics and diagnostics, a temperature excursion is not a quality issue to be weighed commercially. Many products lose efficacy before showing any visible change, which means the only responsible response to an undocumented excursion is to assume the product is compromised.</p>
+
+<p>This is why documentation sits at the centre of pharmaceutical cold chain. A per-consignment temperature record is not administrative overhead; it is the evidence that allows a quality team to release the product rather than destroy it. A generic certificate stating that the vehicle was refrigerated proves nothing about a specific shipment.</p>
+
+<p>Batch-level traceability matters for the same reason. When something does go wrong, the question is immediately “which units, and where are they now” — and a chain that cannot answer that quickly turns a contained problem into a broad recall.</p>
+
+<h2 id="food">Food: shelf life as the currency</h2>
+
+<p>For perishable food, the consequence is usually economic rather than clinical, but it compounds in a way that is easy to underestimate. Every hour above the correct temperature consumes shelf life permanently. Product can arrive looking acceptable and still fail at the retailer three days earlier than it should have — producing a rejection, a credit note and a damaged relationship.</p>
+
+<p>India loses a significant share of its agricultural output to post-harvest spoilage, and most of that loss happens in the gap between the field and the first point of cold storage. For processors and exporters, the cold chain is not a cost of doing business; it is the difference between a sellable product and a write-off.</p>
+
+<blockquote><p>A cold chain without records is not a cold chain. It is refrigeration with optimism attached.</p></blockquote>
+
+<h2 id="building">What a reliable cold chain requires</h2>
+
+<p>The components are not complicated, but all of them have to hold:</p>
+
+<ul>
+<li><strong>Pre-cooling as protocol.</strong> Vehicles brought to temperature before loading, every time, without exception for urgency.</li>
+<li><strong>Continuous monitoring.</strong> Data loggers recording through storage and transit, with the record travelling with the consignment.</li>
+<li><strong>Alerts during the movement.</strong> An excursion flagged while the vehicle is still on the road can often be corrected. One discovered in a report cannot.</li>
+<li><strong>A defined excursion response.</strong> Written actions for a reading outside range, including who decides the product's fate and on what basis.</li>
+<li><strong>Back-up power.</strong> At every facility holding stock, with the switchover tested rather than assumed.</li>
+<li><strong>Managed dock time.</strong> Receiving scheduled so vehicles are unloaded promptly instead of waiting with doors open.</li>
+<li><strong>Trained crews.</strong> The people physically handling the product understand why the protocol exists, which is what makes it survive a bad day.</li>
+</ul>
+
+<p>Cold chain is one of the few areas of logistics where cutting cost at the wrong point does not produce a slightly worse service — it produces a total loss on the consignment. The economics favour doing it properly.</p>`,
+  },
+  {
+    slug: "choosing-the-right-courier-service-for-your-business",
+    title: "Choosing the Right Courier Service for Your Business",
+    tag: "Express",
+    date: "2026-09-22",
+    dateLabel: "22 September 2026",
+    read: "5 min read",
+    icon: "package",
+    excerpt: "Rate cards are the easiest thing to compare and the least useful. Here is what actually determines what a courier relationship costs you.",
+    toc: [
+      ["beyond-rate", "Why the rate card is the wrong starting point"],
+      ["questions", "Seven questions worth asking"],
+      ["red-flags", "Red flags in a proposal"],
+      ["structure", "Structuring the relationship"],
+    ],
+    body: `<p>Choosing a courier partner usually comes down to a rate comparison across two or three providers, with the lowest number winning. It is an understandable approach and a poor one, because the rate is a small component of what the relationship actually costs.</p>
+
+<h2 id="beyond-rate">Why the rate card is the wrong starting point</h2>
+
+<p>The visible cost is the per-consignment rate. The invisible costs are the ones that accumulate: time spent chasing undelivered shipments, customers handled after a missed commitment, COD remittances that take weeks to reconcile, claims for damaged goods that are never settled, and the management attention consumed by all of it.</p>
+
+<p>A provider two rupees cheaper per consignment who creates one unresolved query a week has cost you considerably more than the saving. The difficulty is that the rate appears on a quotation and the rest does not.</p>
+
+<h2 id="questions">Seven questions worth asking</h2>
+
+<h3>1. What is the actual delivery commitment, and what happens when it is missed?</h3>
+<p>“Next day” with no consequence attached is a marketing claim. Ask what the committed window is per destination type, and what the provider does when it slips.</p>
+
+<h3>2. How will we find out about a problem?</h3>
+<p>The useful answer is proactive notification with a reason and a revised estimate. The common answer is that you will find out when your customer tells you.</p>
+
+<h3>3. Who do we call, and do they have authority?</h3>
+<p>A named coordinator who can actually resolve an exception is worth more than a ticketing system with a four-hour first response.</p>
+
+<h3>4. How are undelivered consignments handled?</h3>
+<p>There should be a defined re-attempt sequence and a return flow with visibility — not consignments accumulating at a branch until someone asks.</p>
+
+<h3>5. If we use COD, what is the remittance cycle and reconciliation format?</h3>
+<p>Collection is straightforward; reconciliation is where the pain is. Ask for a sample statement and check whether your finance team can actually match it to orders.</p>
+
+<h3>6. What does the damage claim process look like in practice?</h3>
+<p>Ask for the evidence requirements, the timeline and the settlement rate on claims in the last year. A provider who cannot answer the third part has told you something.</p>
+
+<h3>7. What does genuine coverage look like at our destinations?</h3>
+<p>Most networks are strong in metros. The differences show up in tier-2 and tier-3 locations. Test against your actual destination list, not a coverage map.</p>
+
+<h2 id="red-flags">Red flags in a proposal</h2>
+
+<ul>
+<li>A rate that is substantially below the market with no structural explanation — it usually reverses through surcharges or service quality.</li>
+<li>No written service levels, only verbal assurances.</li>
+<li>Reluctance to disclose which parts of the network are sub-contracted.</li>
+<li>No sample reporting or reconciliation format available before signing.</li>
+<li>Claims handling described in general terms with no stated timeline.</li>
+</ul>
+
+<h2 id="structure">Structuring the relationship</h2>
+
+<p>For businesses shipping with any regularity, an account-based arrangement beats paying counter rates per consignment. It produces agreed rates, consolidated monthly billing, a scheduled daily pickup and a reconciliation report — and it gives both sides a reason to care about the relationship over the long term.</p>
+
+<p>It is also worth being realistic about concentration. A single provider gives you leverage and simplicity; a second provider on a smaller share of volume gives you a benchmark and an alternative when the first has a bad quarter. For most companies past a certain volume, the second option is cheap insurance.</p>
+
+<p>Review the relationship on data rather than impression: on-time percentage, exception rate, claim settlement, reconciliation accuracy. A quarterly conversation against those numbers will improve a mediocre provider faster than switching will.</p>`,
+  },
+];
+
+export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

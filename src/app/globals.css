@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Annantha design tokens
+   Brand colours sampled from the official logo artwork in Annantha.pdf.
+   Declared in @theme so Tailwind generates bg-navy, text-orange, etc.
+   ========================================================================== */
+@theme {
+  --color-navy: #1e223d;
+  --color-navy-700: #2a2f52;
+  --color-navy-600: #363c66;
+
+  --color-orange: #f54f1b;
+  --color-orange-600: #dc4312;
+  --color-orange-100: #fde9e2;
+
+  --color-sand: #e0deae;
+  --color-ivory: #f7f6e4;
+
+  --color-teal: #336468;
+  --color-teal-100: #e3eded;
+
+  --color-ink: #1a1d2e;
+  --color-bodytext: #4a5068;
+  --color-muted: #767d94;
+  --color-line: #e4e6ee;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6f7fb;
+
+  --font-head: var(--font-poppins), "Century Gothic", system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  --shadow-soft: 0 2px 10px rgb(30 34 61 / 0.06);
+  --shadow-card: 0 10px 30px rgb(30 34 61 / 0.08);
+  --shadow-lift: 0 24px 60px rgb(30 34 61 / 0.14);
+
+  --radius-brand: 14px;
+  --radius-brand-lg: 22px;
+}
+
+/* ----- Base ----- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+  }
+
+  body {
+    background: var(--color-surface);
+    color: var(--color-bodytext);
+    font-family: var(--font-body);
+    font-size: 16.5px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-head);
+    color: var(--color-ink);
+    line-height: 1.18;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p { margin: 0 0 1.1em; }
+  p:last-child { margin-bottom: 0; }
+
+  h1 { font-size: clamp(2.1rem, 1.3rem + 3vw, 3.2rem); }
+  h2 { font-size: clamp(1.7rem, 1.2rem + 2.1vw, 2.6rem); }
+  h3 { font-size: clamp(1.15rem, 1rem + 0.7vw, 1.45rem); }
+
+  :focus-visible {
+    outline: 3px solid var(--color-orange);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Grid and flex children default to min-width:auto, which lets a wide child
+     stretch the page past the viewport on small screens. */
+  .grid > *, .flex > * { min-width: 0; }
+}
+
+/* ----- Reusable component classes -----
+   Only for patterns repeated across many components; everything else uses
+   utilities inline. */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 whitespace-nowrap
+           rounded-full border-2 border-transparent px-7 py-3.5
+           font-head text-[0.95rem] font-semibold transition-all duration-200;
+  }
+  .btn svg { @apply h-[17px] w-[17px] shrink-0; }
+
+  .btn-primary {
+    @apply bg-orange text-white shadow-[0_8px_22px_rgb(245_79_27/0.28)]
+           hover:-translate-y-0.5 hover:bg-orange-600
+           hover:shadow-[0_12px_28px_rgb(245_79_27/0.36)];
+  }
+  .btn-navy  { @apply bg-navy text-white hover:-translate-y-0.5 hover:bg-navy-700; }
+  .btn-ghost { @apply border-white/40 text-white hover:border-white hover:bg-white hover:text-navy; }
+  .btn-outline { @apply border-line bg-white text-navy hover:border-navy; }
+
+  .eyebrow {
+    @apply mb-3.5 inline-flex items-center gap-2.5 font-head text-[0.76rem]
+           font-bold tracking-[0.16em] text-orange uppercase;
+  }
+  .eyebrow::before { content: ""; @apply h-0.5 w-6 bg-orange; }
+
+  .wrap { @apply mx-auto w-full max-w-[1200px] px-5; }
+}
+
+/* ----- Long-form article content (hand-authored HTML) ----- */
+.article h2 {
+  font-size: clamp(1.4rem, 1.1rem + 1.1vw, 1.9rem);
+  margin: 2em 0 0.6em;
+}
+.article h3 { margin: 1.7em 0 0.5em; }
+.article p,
+.article li { font-size: 1.04rem; }
+.article p { margin: 0 0 1.1em; }
+.article > p:first-of-type { font-size: 1.14rem; color: var(--color-ink); }
+.article ul,
+.article ol { margin: 0 0 1.1em; padding-left: 1.2em; }
+.article li { margin-bottom: 0.45em; }
+.article ul li::marker { color: var(--color-orange); }
+.article strong { color: var(--color-ink); }
+.article a { color: var(--color-orange); }
+.article a:hover { color: var(--color-orange-600); }
+.article blockquote {
+  margin: 1.8em 0;
+  padding: 22px 26px;
+  background: var(--color-ivory);
+  border-left: 4px solid var(--color-orange);
+  border-radius: 0 var(--radius-brand) var(--radius-brand) 0;
+  font-size: 1.06rem;
+  font-style: italic;
+  color: var(--color-ink);
+}
+.article blockquote p:last-child { margin: 0; }
+
+/* ----- Process steps: the dashed connector between numbers ----- */
+.step-connector::after {
+  content: "";
+  position: absolute;
+  top: 34px;
+  left: 72px;
+  right: -24px;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, var(--color-line) 0 7px, transparent 7px 14px);
+}
+.step-connector:last-child::after { display: none; }
+.on-navy .step-connector::after {
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.22) 0 7px, transparent 7px 14px);
+}
+@media (max-width: 1080px) {
+  .step-connector:nth-child(2)::after { display: none; }
+}
+@media (max-width: 680px) {
+  .step-connector::after { display: none; }
+}
+
+/* ----- FAQ disclosure ----- */
+.faq-item summary { list-style: none; cursor: pointer; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  translate: 0 -50%;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--color-orange);
+}
+.faq-item[open] summary::after { content: "\2212"; }
+
+/* ----- Reveal on scroll ----- */
+.reveal {
+  opacity: 0;
+  translate: 0 22px;
+  transition: opacity 0.6s ease, translate 0.6s ease;
+}
+.reveal.is-in { opacity: 1; translate: 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; translate: 0 0; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+}
