@@ -30,7 +30,7 @@ const crumbs = [
     }
 ];
 const metadata = {
-    title: "Contact — Logistics Company in Jaipur, India",
+    title: "Contact: Logistics Company in Jaipur, India",
     description: `Contact ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name} for logistics and supply chain solutions. Call ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].phone}, ` + `email ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].email}, or send an enquiry for a written quote within one working day.`,
     alternates: {
         canonical: "/contact"
@@ -43,7 +43,7 @@ const nextSteps = [
     ],
     [
         "We come back in writing",
-        "Mode options, network plan, SLAs and a transparent rate card — usually within one working day."
+        "Mode options, network plan, SLAs and a transparent rate card, usually within one working day."
     ],
     [
         "We agree the detail",
@@ -125,7 +125,7 @@ function ContactPage() {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["PageHero"], {
                 title: `Contact ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name}`,
-                sub: "Tell us what you move and where it hurts. One working day for a written response — no call-centre loop.",
+                sub: "Tell us what you move and where it hurts. One working day for a written response. No call-centre loop.",
                 crumbs: crumbs
             }, void 0, false, {
                 fileName: "[project]/src/app/contact/page.tsx",

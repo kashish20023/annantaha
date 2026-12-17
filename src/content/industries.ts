@@ -10,7 +10,7 @@ export const industries: Industry[] = [
     heroSub: "Movement of sensitive documents and high-value banking assets, with the custody trail that auditors and regulators expect.",
     intro: [
       "Banking logistics is judged on two things: did it arrive on time, and can you prove where it was at every point in between. Cheque books, KYC files, policy documents, cards and ATM hardware all carry custody and confidentiality obligations that ordinary freight does not.",
-      "Annantha supports banks, NBFCs, insurers and their service partners with secure movement, scheduled branch distribution and specialised ATM handling — documented to a standard that survives an audit.",
+      "Annantha supports banks, NBFCs, insurers and their service partners with secure movement, scheduled branch distribution and specialised ATM handling, documented to a standard that survives an audit.",
     ],
     challenges: [
       "Confidential documents moving between branches, vendors and customers",
@@ -59,7 +59,7 @@ export const industries: Industry[] = [
     fullTitle: "Alcoholic Beverages (Alcobev)",
     icon: "bottle",
     teaser: "Permit-compliant, excise-aware movement and storage of alcoholic beverages.",
-    heroSub: "Movement where the paperwork is as regulated as the product — handled by people who know the state-by-state rules.",
+    heroSub: "Movement where the paperwork is as regulated as the product, handled by people who know the state-by-state rules.",
     intro: [
       "Alcobev logistics fails on documentation far more often than on handling. Permits, excise formalities and state-specific rules change at every border, and a consignment held at a check post is both a cost and a compliance event.",
       "Annantha handles alcoholic beverage movement and storage with permit-aware planning, careful fragile-goods handling and the documentation discipline the category demands.",
@@ -85,14 +85,14 @@ export const industries: Industry[] = [
     fullTitle: "Fast-Moving Consumer Goods",
     icon: "box",
     teaser: "High-velocity distribution, warehousing and returns across the FMCG channel.",
-    heroSub: "Volume, velocity and tight delivery windows — handled across modern trade, general trade and e-commerce.",
+    heroSub: "Volume, velocity and tight delivery windows, handled across modern trade, general trade and e-commerce.",
     intro: [
       "FMCG supply chains are judged on availability. Stock sitting in the wrong warehouse is as damaging as stock that never arrived, and in a category running on thin margins, every avoidable handling cost matters.",
       "Annantha supports FMCG brands and distributors with multi-city warehousing, scheduled distribution across channels, and a returns flow that recovers value rather than absorbing it.",
     ],
     challenges: [
       "High volume and high SKU count with short shelf life on some lines",
-      "Multiple channels — modern trade, general trade, e-commerce — with different requirements",
+      "Multiple channels (modern trade, general trade, e-commerce) with different requirements",
       "Appointment-based delivery into organised retail docks",
       "Promotional spikes and seasonal demand swings",
       "Near-expiry and damaged stock returning through the channel",
@@ -114,7 +114,7 @@ export const industries: Industry[] = [
     heroSub: "Specialised handling for a sector where safety compliance, remote sites and project timelines all have to be met at once.",
     intro: [
       "Energy sector logistics mixes two very different problems: routine replenishment of packed products to a wide network, and one-off project cargo into sites with difficult access and unforgiving schedules.",
-      "Annantha supports both — lubricant and packed-product distribution, equipment and spares movement, and procurement for operations that cannot afford an open requirement.",
+      "Annantha supports both: lubricant and packed-product distribution, equipment and spares movement, and procurement for operations that cannot afford an open requirement.",
     ],
     challenges: [
       "Safety and dangerous-goods compliance across the movement",
@@ -129,7 +129,7 @@ export const industries: Industry[] = [
       ["Remote site delivery", "Delivery into access-constrained and remote locations with coordination against site working windows."],
       ["Consolidated procurement", "Multi-supplier sourcing and consolidated inbound movement to reduce both cost and administrative load."],
     ],
-    services: ["lubricant-logistics", "freight-forwarding", "procurement", "vendor-management"],
+    services: ["lubricant-logistics", "freight-forwarding", "specialised-cargo-handling", "procurement"],
   },
   {
     slug: "ecommerce-retail",
@@ -140,7 +140,7 @@ export const industries: Industry[] = [
     heroSub: "Order-level accuracy at parcel volumes, with a returns flow that does not quietly erode the margin.",
     intro: [
       "Online retail inverts the traditional logistics problem: thousands of small shipments to individual addresses, each one visible to the customer, and a return rate that can reach double digits on some categories.",
-      "Annantha handles storage, pick-pack fulfilment, last-mile delivery and the full returns cycle — with reconciliation that lets you see what the channel is really costing.",
+      "Annantha handles storage, pick-pack fulfilment, last-mile delivery and the full returns cycle, with reconciliation that lets you see what the channel is really costing.",
     ],
     challenges: [
       "High order volume with order-level accuracy expectations",
@@ -181,7 +181,59 @@ export const industries: Industry[] = [
       ["Emergency express", "Same-day and time-definite movement for line-down and critical spare requirements."],
       ["Heavy and ODC movement", "Oversized component movement with appropriate vehicles, permits and route planning."],
     ],
-    services: ["transportation-distribution", "courier-express", "procurement", "warehousing"],
+    services: ["transportation-distribution", "specialised-cargo-handling", "procurement", "warehousing"],
+  },
+  {
+    slug: "manufacturing-industrial",
+    title: "Manufacturing & Industrial",
+    fullTitle: "Manufacturing & Industrial",
+    icon: "factory",
+    teaser: "Inbound raw material, plant-to-plant movement and finished-goods despatch on a production clock.",
+    heroSub: "Logistics measured against the line, not against a transit average: material in when the plan needs it, finished goods out before the yard fills.",
+    intro: [
+      "Manufacturing logistics is judged by a single number nobody writes on a rate card: whether the line kept running. An inbound consignment that lands a day late does not cost a day of freight, it costs a shift of capacity, and the recovery usually involves an air freight bill that dwarfs whatever the delay saved.",
+      "Annantha supports manufacturers on both sides of the plant: scheduled inbound from suppliers, inter-plant and job-work movement, and finished-goods despatch to distributors, dealers and institutional buyers. Where the movement is oversized or sensitive, it is planned as specialised cargo rather than squeezed into a standard load.",
+    ],
+    challenges: [
+      "Inbound material tied to a production schedule with little float",
+      "Supplier bases spread across clusters, states and import routes",
+      "Inter-plant, job-work and subcontractor movement to reconcile",
+      "Over-dimensional machinery and equipment with permit requirements",
+      "Finished-goods despatch competing for the same yard and manpower",
+    ],
+    how: [
+      ["Inbound to the production plan", "Milk runs and scheduled pickups from your supplier cluster, sequenced to the production plan rather than to whichever vehicle is free, with exceptions flagged before the line is affected."],
+      ["Inter-plant and job-work movement", "Movement between units and subcontractors tracked against challans, so material out and material back reconcile without a month-end hunt."],
+      ["Plant equipment and ODC moves", "Site-surveyed movement of machinery and over-dimensional loads, with permits, lifting arrangements and access confirmed before the vehicle is scheduled."],
+      ["Finished-goods distribution", "Despatch planning and multi-drop distribution to dealers, distributors and institutional buyers, with proof of delivery returned against each invoice."],
+    ],
+    services: ["specialised-cargo-handling", "transportation-distribution", "warehousing", "procurement"],
+  },
+  {
+    slug: "electronics-technology",
+    title: "Electronics & Technology",
+    fullTitle: "Electronics & Technology",
+    icon: "chip",
+    teaser: "High-value, fragile and serial-tracked movement for devices, components and IT hardware.",
+    heroSub: "Cargo where the value per kilo is high, the handling tolerance is low, and every unit has a serial number somebody will ask about.",
+    intro: [
+      "Electronics logistics concentrates risk into small, expensive boxes. Static, moisture, vibration and a single careless drop all write off stock that a general carrier would treat as another carton, and the loss is rarely visible until the customer opens it.",
+      "Annantha handles electronics and IT hardware with ESD-aware packing, serial-level tracking and a documented condition record at every transfer, across new despatch, deployment to sites, and the repair and return flows that most providers treat as an afterthought.",
+    ],
+    challenges: [
+      "High value per consignment, with pilferage and damage exposure",
+      "Static, moisture and vibration sensitivity in transit and storage",
+      "Serial and IMEI-level tracking demanded by finance and warranty teams",
+      "Short product cycles that turn slow stock into written-down stock",
+      "Heavy repair, replacement and return volumes running against the forward flow",
+    ],
+    how: [
+      ["Protective handling", "ESD-aware packing, moisture barriers and cushioned, braced loading for sensitive boards, devices and instruments, with impact indicators where the cargo justifies them."],
+      ["Serial-level traceability", "Serial, IMEI or asset tags captured at receipt, storage and despatch, so warranty, finance and audit queries resolve from the record instead of from memory."],
+      ["Secure, insured movement", "Sealed handling, escorted movement where value requires it, and a signed, photographed handover at each transfer point."],
+      ["Returns and repair flows", "Collection, grading, routing to repair and redeployment or disposal, with each unit tracked through the loop rather than disappearing into it."],
+    ],
+    services: ["courier-express", "reverse-logistics", "warehousing", "specialised-cargo-handling"],
   },
   {
     slug: "agri-food",
@@ -189,7 +241,7 @@ export const industries: Industry[] = [
     fullTitle: "Agriculture & Food Processing",
     icon: "leaf",
     teaser: "Cold chain and bulk movement for perishables, processed food and agri commodities.",
-    heroSub: "Moving product that is losing shelf life from the moment it is harvested — with the temperature chain and the speed to match.",
+    heroSub: "Moving product that is losing shelf life from the moment it is harvested, with the temperature chain and the speed to match.",
     intro: [
       "Agricultural and food logistics is a race against spoilage. Every hour at an incorrect temperature, every extra handling point and every delay at a loading dock converts directly into reduced shelf life and rejected consignments.",
       "Annantha supports the sector with temperature-controlled storage and transport, bulk commodity movement and distribution to processors, institutional buyers and the retail channel.",

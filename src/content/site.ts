@@ -1,3 +1,5 @@
+import type { IconName } from "./types";
+
 /**
  * Company details, sourced from the Annantha brand deck.
  * Change anything here and it updates across every page.
@@ -16,7 +18,7 @@ export const site = {
   email: "info@annantha.com",
 
   addressLine: "L-25 Radha Vihar, New Sanganer Road",
-  addressCity: "Jaipur, Rajasthan – 302019",
+  addressCity: "Jaipur, Rajasthan 302019",
   locality: "Jaipur",
   region: "Rajasthan",
   postalCode: "302019",
@@ -24,27 +26,33 @@ export const site = {
 
   founder: "Vijay Kumar",
   founderRole: "Founder",
-  hours: "24/7 operations · Office: Mon–Sat, 9:30 AM – 7:00 PM",
+  hours: "24/7 operations · Office: Mon to Sat, 9:30 AM to 7:00 PM",
+
+  /** Company profile PDF, served from /public. */
+  brochure: "/annantha-company-profile.pdf",
 
   linkedin: "https://www.linkedin.com/company/annantha",
   facebook: "https://www.facebook.com/annantha",
   instagram: "https://www.instagram.com/annantha",
 } as const;
 
+/** Cover copy, taken from the brochure. */
 export const hero = {
-  h1Top: "End-to-End Logistics",
-  h1Mid: "& Supply Chain",
-  h1Accent: "Solutions",
-  kicker: "One Partner. Complete Logistics Solutions.",
+  h1Top: "The future moves.",
+  h1Accent: "We help move it.",
+  kicker: "Moving goods. Connecting possibilities.",
   body:
-    "From procurement to delivery, we simplify your entire supply chain with " +
-    "reliable, efficient and customised logistics solutions — built around " +
-    "how your business actually runs.",
+    "Businesses are constantly evolving. Their supply chains should be ready to " +
+    "move with them. Whether it is cargo transportation, warehousing or a more " +
+    "complex logistics requirement, Annantha is here to help create a more " +
+    "connected way forward.",
+  /** Keeps the search-visible keywords in the panel under the headline. */
+  sub: "End-to-end logistics and supply chain solutions, from Jaipur across India.",
 };
 
 export const stats: { num: number; suffix: string; label: string }[] = [
-  { num: 10, suffix: "+", label: "Logistics services under one roof" },
-  { num: 8, suffix: "+", label: "Industries served across India" },
+  { num: 11, suffix: "+", label: "Logistics services under one roof" },
+  { num: 10, suffix: "+", label: "Industries served across India" },
   { num: 24, suffix: "/7", label: "Control tower & support" },
   { num: 99, suffix: "%", label: "On-time delivery commitment" },
 ];
@@ -53,11 +61,11 @@ export const stats: { num: number; suffix: string; label: string }[] = [
 export const why: [string, string][] = [
   [
     "End-to-End Supply Chain Management",
-    "Procurement, storage, movement and returns handled by one accountable partner — no gaps between vendors, no finger-pointing.",
+    "Procurement, storage, movement and returns handled by one accountable partner. No gaps between vendors, no finger-pointing.",
   ],
   [
     "Customised Logistics Solutions",
-    "Networks, routes and SLAs designed around your product, your seasonality and your customers — not forced into a standard template.",
+    "Networks, routes and SLAs designed around your product, your seasonality and your customers, not forced into a standard template.",
   ],
   [
     "Reliable & Secure Cargo Handling",
@@ -78,7 +86,7 @@ export const why: [string, string][] = [
 ];
 
 export const process: [string, string][] = [
-  ["Understand", "We map your current flow — volumes, lanes, pain points and cost per shipment — before proposing anything."],
+  ["Understand", "We map your current flow (volumes, lanes, pain points and cost per shipment) before proposing anything."],
   ["Design", "A written solution: mode mix, network, handling plan, SLAs and a transparent rate card."],
   ["Execute", "Dedicated coordinators mobilise vehicles, space and manpower, with a documented handover."],
   ["Improve", "Monthly performance reviews against agreed KPIs, with cost and service actions for the next quarter."],
@@ -91,4 +99,50 @@ export const trust: string[] = [
   "Pan-India partner network",
   "Documented SOPs per account",
   "Transparent, single-invoice billing",
+];
+
+/**
+ * The brochure's "Beyond the movement" panel: coordination work that sits
+ * around the core services rather than replacing them. Items that already
+ * have a full service page link to it.
+ */
+export const extendedCapabilities: {
+  icon: IconName;
+  title: string;
+  text: string;
+  href?: string;
+}[] = [
+  {
+    icon: "cart",
+    title: "Procurement Support",
+    text: "Sourcing, vendor negotiation and purchase coordination, so material arrives on the schedule your production or sales plan assumes.",
+    href: "/services/procurement",
+  },
+  {
+    icon: "users",
+    title: "Vendor Management",
+    text: "Onboarding, compliance tracking and performance measurement across your logistics vendors, with one scorecard instead of eight relationships.",
+    href: "/services/vendor-management",
+  },
+  {
+    icon: "layers",
+    title: "Inventory Management",
+    text: "Stock accuracy, ageing visibility, reorder triggers and FEFO or FIFO discipline, so you hold what sells and stop funding what does not.",
+  },
+  {
+    icon: "route",
+    title: "Distribution Management",
+    text: "Network design, stocking-point placement and replenishment planning across regions, built around delivery windows rather than vehicle availability.",
+  },
+  {
+    icon: "headset",
+    title: "Shipment Coordination",
+    text: "A named coordinator running bookings, handovers, documentation and exception calls across every leg, so chasing stops being your team's job.",
+  },
+  {
+    icon: "atm",
+    title: "Equipment & ATM Movement",
+    text: "Site-surveyed movement, installation support and escorted handling for ATMs, machinery and other equipment that will not fit in a standard load.",
+    href: "/services/atm-movement",
+  },
 ];

@@ -1,3 +1,40 @@
-{"timestamp":"00:00:00.906","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:04.685","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:00:11.064","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:01.211","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:04.428","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:13.148","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:00:13.215","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
+{"timestamp":"00:14:37.953","source":"Server","level":"LOG","message":"✓ Compiled in 792ms"}
+{"timestamp":"00:14:38.203","source":"Server","level":"LOG","message":"✓ Compiled in 3ms"}
+{"timestamp":"00:14:50.999","source":"Server","level":"LOG","message":"✓ Compiled in 126ms"}
+{"timestamp":"00:15:06.231","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}
+{"timestamp":"00:15:33.448","source":"Server","level":"LOG","message":"✓ Compiled in 56ms"}
+{"timestamp":"00:16:08.457","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}
+{"timestamp":"00:16:19.741","source":"Server","level":"LOG","message":"✓ Compiled in 47ms"}
+{"timestamp":"00:16:27.514","source":"Server","level":"LOG","message":"✓ Compiled in 230ms"}
+{"timestamp":"00:16:40.440","source":"Server","level":"LOG","message":"✓ Compiled in 73ms"}
+{"timestamp":"00:16:58.652","source":"Server","level":"LOG","message":"✓ Compiled in 69ms"}
+{"timestamp":"00:17:16.665","source":"Server","level":"LOG","message":"✓ Compiled in 57ms"}
+{"timestamp":"00:17:36.165","source":"Server","level":"LOG","message":"✓ Compiled in 40ms"}
+{"timestamp":"00:17:43.671","source":"Server","level":"LOG","message":"✓ Compiled in 81ms"}
+{"timestamp":"00:17:48.509","source":"Server","level":"LOG","message":"✓ Compiled in 39ms"}
+{"timestamp":"00:19:42.276","source":"Server","level":"LOG","message":"✓ Compiled in 92ms"}
+{"timestamp":"00:27:35.850","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:40:07.928","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:40:23.975","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:40:23.989","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
+{"timestamp":"00:45:15.896","source":"Server","level":"LOG","message":"✓ Compiled in 618ms"}
+{"timestamp":"00:45:35.668","source":"Server","level":"LOG","message":"✓ Compiled in 167ms"}
+{"timestamp":"00:45:50.562","source":"Server","level":"LOG","message":"✓ Compiled in 163ms"}
+{"timestamp":"00:46:26.149","source":"Server","level":"LOG","message":"✓ Compiled in 149ms"}
+{"timestamp":"00:46:53.321","source":"Server","level":"LOG","message":"✓ Compiled in 75ms"}
+{"timestamp":"00:47:03.784","source":"Server","level":"LOG","message":"✓ Compiled in 93ms"}
+{"timestamp":"00:47:11.793","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
+{"timestamp":"00:47:34.808","source":"Server","level":"LOG","message":"✓ Compiled in 59ms"}
+{"timestamp":"00:47:48.501","source":"Server","level":"LOG","message":"✓ Compiled in 70ms"}
+{"timestamp":"00:48:10.175","source":"Server","level":"LOG","message":"✓ Compiled in 67ms"}
+{"timestamp":"00:48:33.912","source":"Server","level":"LOG","message":"✓ Compiled in 68ms"}
+{"timestamp":"00:50:20.869","source":"Server","level":"LOG","message":"✓ Compiled in 152ms"}
+{"timestamp":"00:51:08.503","source":"Server","level":"LOG","message":"✓ Compiled in 101ms"}
+{"timestamp":"00:52:14.949","source":"Server","level":"LOG","message":"✓ Compiled in 79ms"}
+{"timestamp":"00:52:58.824","source":"Server","level":"LOG","message":"✓ Compiled in 192ms"}
+{"timestamp":"00:54:21.451","source":"Server","level":"LOG","message":"✓ Compiled in 147ms"}
+{"timestamp":"00:56:01.986","source":"Server","level":"LOG","message":"✓ Compiled in 178ms"}

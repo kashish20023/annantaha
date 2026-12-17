@@ -8,13 +8,13 @@ import type { IconName } from "@/content/types";
 const steps: { title: string; meta: string; icon: IconName; state: "done" | "active" | "todo" }[] = [
   { title: "Booking confirmed", meta: "Consignment registered and documentation verified", icon: "check", state: "done" },
   { title: "Picked up", meta: "Collected from origin and handed to the network", icon: "check", state: "done" },
-  { title: "In transit", meta: "Moving on the planned route — milestone updates active", icon: "truck", state: "active" },
+  { title: "In transit", meta: "Moving on the planned route, milestone updates active", icon: "truck", state: "active" },
   { title: "Out for delivery", meta: "Final leg to the consignee", icon: "package", state: "todo" },
   { title: "Delivered", meta: "Digital proof of delivery captured", icon: "check", state: "todo" },
 ];
 
 const dotTone = {
-  done: "bg-teal",
+  done: "bg-ok",
   active: "bg-orange ring-5 ring-orange/18",
   todo: "bg-line",
 };
@@ -56,8 +56,8 @@ export default function TrackingWidget() {
             Consignment <span className="text-orange">{shown}</span>
           </h3>
           <p className="m-0 text-[0.9rem] text-muted">
-            This is an illustrative status view. Live tracking runs off our operations system —
-            for the current position of a live consignment, call{" "}
+            This is an illustrative status view. Live tracking runs off our operations system. For
+            the current position of a live consignment, call{" "}
             <a href={`tel:${site.phoneHref}`}>{site.phone}</a> or email{" "}
             <a href={`mailto:${site.email}`}>{site.email}</a>.
           </p>

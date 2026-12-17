@@ -41,6 +41,9 @@ const paths: Record<IconName, string> = {
   whatsapp: "<path d=\"M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a14.6 14.6 0 0 1-6.3-5.6c-.5-.8-.8-1.7-.8-2.6 0-1 .5-1.5.7-1.7a.8.8 0 0 1 .6-.3h.4c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6a9.5 9.5 0 0 0 4 3.5c.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.3.4.5a2 2 0 0 1-.1.8Z\" fill=\"currentColor\" stroke=\"none\"/>",
   linkedin: "<path d=\"M4.5 9h3v11h-3Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"6\" cy=\"5.5\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.5 9h2.9v1.5a3.2 3.2 0 0 1 2.9-1.6c2.5 0 4.2 1.6 4.2 4.7V20h-3v-5.7c0-1.5-.6-2.4-1.9-2.4s-2.1.9-2.1 2.4V20h-3Z\" fill=\"currentColor\" stroke=\"none\"/>",
   facebook: "<path d=\"M14.5 8.5V6.9c0-.8.3-1.2 1.2-1.2h1.6V2.6h-2.7c-3 0-4.1 1.8-4.1 4.1v1.8H8.2v3.2h2.3V21h4v-9.3h2.6l.4-3.2Z\" fill=\"currentColor\" stroke=\"none\"/>",
+  factory: "<path d=\"M3 21V10.5l6 3.5V10.5l6 3.5V4.5h5V21\"/><path d=\"M2 21h20\"/><path d=\"M6 17.5h2\"/><path d=\"M11 17.5h2\"/><path d=\"M16.5 17.5h2\"/>",
+  chip: "<rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"1.6\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\"0.6\"/><path d=\"M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4\"/>",
+  crane: "<path d=\"M5 21V9\"/><path d=\"M19 21V9\"/><path d=\"M3 9h18\"/><path d=\"M5 12.5h2.5\"/><path d=\"M16.5 12.5H19\"/><path d=\"M12 9v3\"/><rect x=\"8.5\" y=\"12\" width=\"7\" height=\"4.5\" rx=\"0.6\"/><path d=\"M2 21h20\"/>",
   instagram: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.4\" cy=\"6.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/>",
 };
 

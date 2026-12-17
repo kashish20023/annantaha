@@ -30,7 +30,7 @@ const crumbs = [
     }
 ];
 const metadata = {
-    title: "Careers — Logistics Jobs in Jaipur",
+    title: "Careers: Logistics Jobs in Jaipur",
     description: `Join ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name}. Open roles in operations, warehousing, cold chain, business ` + `development, vendor management and accounts in Jaipur, Rajasthan.`,
     alternates: {
         canonical: "/careers"
@@ -40,7 +40,7 @@ const roles = [
     [
         "Operations Coordinator",
         "Jaipur",
-        "Own a set of accounts end to end — bookings, vehicle planning, exception handling and the daily call with clients."
+        "Own a set of accounts end to end: bookings, vehicle planning, exception handling and the daily call with clients."
     ],
     [
         "Warehouse Supervisor",
@@ -117,7 +117,7 @@ function CareersPage() {
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    children: "We hire for that. If you are the kind of person who follows up before being chased, writes things down, and would rather deliver bad news early than explain it late — you will do well here."
+                                    children: "We hire for that. If you are the kind of person who follows up before being chased, writes things down, and would rather deliver bad news early than explain it late, you will do well here."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/careers/page.tsx",
                                     lineNumber: 48,
@@ -215,7 +215,7 @@ function CareersPage() {
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: `mailto:${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].email}?subject=${encodeURIComponent(`Application — ${title}`)}`,
+                                        href: `mailto:${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].email}?subject=${encodeURIComponent(`Application: ${title}`)}`,
                                         className: "font-head mt-auto inline-flex items-center gap-2 text-[0.88rem] font-semibold text-navy group-hover:text-orange",
                                         children: [
                                             "Apply for this role",
@@ -288,7 +288,7 @@ function CareersPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CtaBand"], {
-                title: "Not looking for a job — looking for a logistics partner?",
+                title: "Not looking for a job, but for a logistics partner?",
                 text: "That is the other half of what we do. Send us your requirement and we will come back with a written solution."
             }, void 0, false, {
                 fileName: "[project]/src/app/careers/page.tsx",

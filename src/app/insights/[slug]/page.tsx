@@ -88,7 +88,7 @@ export default async function PostPage({ params }: Params) {
 
             <hr className="mt-11 mb-7 border-0 border-t border-line" />
             <p className="text-[0.95rem] text-muted">
-              Published by <strong className="text-ink">{site.name}</strong> — {site.tagline}. If
+              Published by <strong className="text-ink">{site.name}</strong>, {site.tagline}. If
               this is a problem you are living with,{" "}
               <Link href="/contact">tell us about it</Link>.
             </p>
@@ -114,7 +114,7 @@ export default async function PostPage({ params }: Params) {
             <div className="rounded-brand border border-navy bg-navy p-6 text-[#B6BCD4]">
               <h4 className="mb-3.5 text-base text-white">Get this reviewed properly</h4>
               <p className="text-[0.92rem]">
-                Send us your current flow — volumes, lanes and pain points. You get a written
+                Send us your current flow: volumes, lanes and pain points. You get a written
                 assessment of where the cost is and what we would change.
               </p>
               <Link href="/contact" className="btn btn-primary">

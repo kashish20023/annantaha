@@ -156,8 +156,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Reveal$
 ;
 ;
 ;
-const cardBase = "group relative flex flex-col overflow-hidden rounded-brand border border-line bg-white transition-all duration-300 hover:-translate-y-1.5 hover:border-transparent hover:shadow-card";
-const accentBar = "absolute top-0 left-0 h-[3px] w-0 transition-[width] duration-300 group-hover:w-full";
+const cardBase = "group relative flex flex-col overflow-hidden border border-line bg-white transition-all duration-300 hover:-translate-y-1.5 hover:border-transparent hover:shadow-card";
+const accentBar = "absolute top-0 left-0 h-[4px] w-0 transition-[width] duration-300 group-hover:w-full";
+/* The brochure sets every capability icon in a solid orange square. */ const iconTile = "mb-5 grid shrink-0 place-items-center text-white transition-transform duration-300 group-hover:-translate-y-0.5";
+const cardTitle = "display mb-2.5 text-[1.05rem] text-ink";
+const cardLink = "font-head mt-auto inline-flex items-center gap-2 text-[0.8rem] font-bold tracking-[0.08em] uppercase text-navy group-hover:text-orange";
 function ServiceCard({ service, delay = 0 }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Reveal$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
         delay: delay,
@@ -169,30 +172,30 @@ function ServiceCard({ service, delay = 0 }) {
                 className: `${accentBar} bg-orange`
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 15,
+                lineNumber: 24,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "mb-5 grid h-14 w-14 shrink-0 place-items-center rounded-[14px] bg-orange-100 text-orange transition-all duration-300 group-hover:-rotate-6 group-hover:bg-orange group-hover:text-white",
+                className: `${iconTile} h-13 w-13 bg-orange`,
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                     name: service.icon,
                     className: "h-6.5 w-6.5"
                 }, void 0, false, {
                     fileName: "[project]/src/components/Cards.tsx",
-                    lineNumber: 17,
+                    lineNumber: 26,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 16,
+                lineNumber: 25,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                className: "mb-2.5 text-[1.18rem]",
+                className: cardTitle,
                 children: service.title
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 19,
+                lineNumber: 28,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -200,12 +203,12 @@ function ServiceCard({ service, delay = 0 }) {
                 children: service.teaser
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 20,
+                lineNumber: 29,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                 href: `/services/${service.slug}`,
-                className: "font-head mt-auto inline-flex items-center gap-2 text-[0.88rem] font-semibold text-navy group-hover:text-orange",
+                className: cardLink,
                 children: [
                     "Explore service",
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -213,19 +216,19 @@ function ServiceCard({ service, delay = 0 }) {
                         className: "h-4 w-4 transition-transform group-hover:translate-x-1"
                     }, void 0, false, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 26,
+                        lineNumber: 32,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 21,
+                lineNumber: 30,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/Cards.tsx",
-        lineNumber: 14,
+        lineNumber: 23,
         columnNumber: 5
     }, this);
 }
@@ -237,33 +240,33 @@ function IndustryCard({ industry, delay = 0 }) {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                 "aria-hidden": true,
-                className: `${accentBar} bg-teal`
+                className: `${accentBar} bg-orange`
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 35,
+                lineNumber: 41,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "mb-5 grid h-12.5 w-12.5 shrink-0 place-items-center rounded-xl bg-teal-100 text-teal transition-all duration-300 group-hover:-rotate-6 group-hover:bg-teal group-hover:text-white",
+                className: `${iconTile} h-12 w-12 bg-navy`,
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                     name: industry.icon,
                     className: "h-6 w-6"
                 }, void 0, false, {
                     fileName: "[project]/src/components/Cards.tsx",
-                    lineNumber: 37,
+                    lineNumber: 43,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 36,
+                lineNumber: 42,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                className: "mb-2.5 text-[1.18rem]",
+                className: cardTitle,
                 children: industry.title
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 39,
+                lineNumber: 45,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -271,12 +274,12 @@ function IndustryCard({ industry, delay = 0 }) {
                 children: industry.teaser
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 40,
+                lineNumber: 46,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                 href: `/industries/${industry.slug}`,
-                className: "font-head mt-auto inline-flex items-center gap-2 text-[0.88rem] font-semibold text-navy group-hover:text-orange",
+                className: cardLink,
                 children: [
                     "See how we help",
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -284,19 +287,19 @@ function IndustryCard({ industry, delay = 0 }) {
                         className: "h-4 w-4 transition-transform group-hover:translate-x-1"
                     }, void 0, false, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 46,
+                        lineNumber: 49,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 41,
+                lineNumber: 47,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/Cards.tsx",
-        lineNumber: 34,
+        lineNumber: 40,
         columnNumber: 5
     }, this);
 }
@@ -311,18 +314,18 @@ function PostCard({ post, delay = 0 }) {
                 className: `${accentBar} z-2 bg-orange`
             }, void 0, false, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 55,
+                lineNumber: 58,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "relative grid h-45 place-items-center overflow-hidden bg-[linear-gradient(135deg,#1E223D,#343A68)]",
+                className: "dusk relative grid h-45 place-items-center overflow-hidden",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         "aria-hidden": true,
-                        className: "absolute -top-17 -right-17 h-50 w-50 rotate-45 bg-orange opacity-30"
+                        className: "chevron-motif pointer-events-none absolute top-0 -right-8 h-full w-32 opacity-90"
                     }, void 0, false, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 57,
+                        lineNumber: 60,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -330,13 +333,13 @@ function PostCard({ post, delay = 0 }) {
                         className: "relative z-1 h-16 w-16 text-white/90"
                     }, void 0, false, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 58,
+                        lineNumber: 64,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 56,
+                lineNumber: 59,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -350,43 +353,43 @@ function PostCard({ post, delay = 0 }) {
                                 children: post.tag
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Cards.tsx",
-                                lineNumber: 62,
+                                lineNumber: 68,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: post.dateLabel
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Cards.tsx",
-                                lineNumber: 63,
+                                lineNumber: 69,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: post.read
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Cards.tsx",
-                                lineNumber: 64,
+                                lineNumber: 70,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 61,
+                        lineNumber: 67,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                        className: "mb-2.5 text-[1.1rem] leading-snug",
+                        className: "mb-2.5 text-[1.08rem] leading-snug",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                             href: `/insights/${post.slug}`,
                             className: "text-ink group-hover:text-orange",
                             children: post.title
                         }, void 0, false, {
                             fileName: "[project]/src/components/Cards.tsx",
-                            lineNumber: 67,
+                            lineNumber: 73,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 66,
+                        lineNumber: 72,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -394,12 +397,12 @@ function PostCard({ post, delay = 0 }) {
                         children: post.excerpt
                     }, void 0, false, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 71,
+                        lineNumber: 77,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         href: `/insights/${post.slug}`,
-                        className: "font-head mt-auto inline-flex items-center gap-2 text-[0.88rem] font-semibold text-navy group-hover:text-orange",
+                        className: cardLink,
                         children: [
                             "Read article",
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -407,25 +410,25 @@ function PostCard({ post, delay = 0 }) {
                                 className: "h-4 w-4 transition-transform group-hover:translate-x-1"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Cards.tsx",
-                                lineNumber: 77,
+                                lineNumber: 80,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/Cards.tsx",
-                        lineNumber: 72,
+                        lineNumber: 78,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Cards.tsx",
-                lineNumber: 60,
+                lineNumber: 66,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/Cards.tsx",
-        lineNumber: 54,
+        lineNumber: 57,
         columnNumber: 5
     }, this);
 }
@@ -454,6 +457,8 @@ __turbopack_context__.n(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$c
 __turbopack_context__.s([
     "CheckGrid",
     ()=>CheckGrid,
+    "ChevronMotif",
+    ()=>ChevronMotif,
     "CtaBand",
     ()=>CtaBand,
     "FeatureList",
@@ -485,8 +490,8 @@ function Section({ children, tone = "default", tight = false, className = "" }) 
     const tones = {
         default: "bg-white",
         alt: "bg-surface-alt",
-        ivory: "bg-ivory",
-        navy: "on-navy bg-navy text-[#C9CEE2]"
+        tint: "bg-tint",
+        navy: "on-navy dusk text-[#AEB4D0]"
     };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         className: `${tones[tone]} ${tight ? "py-10 md:py-18" : "py-14 md:py-26"} ${className}`,
@@ -504,51 +509,61 @@ function Section({ children, tone = "default", tight = false, className = "" }) 
         columnNumber: 5
     }, this);
 }
-function SectionHead({ eyebrow, title, text, center = false, onNavy = false }) {
+function SectionHead({ eyebrow, title, text, center = false, onNavy = false, tone = "navy" }) {
+    const colour = tone === "orange" ? "text-orange" : onNavy ? "text-white" : "text-ink";
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: `mb-8 max-w-[720px] md:mb-13 ${center ? "mx-auto text-center" : ""}`,
+        className: `mb-9 max-w-[760px] md:mb-13 ${center ? "mx-auto text-center" : ""}`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                className: `eyebrow ${center ? "justify-center" : ""}`,
+                className: "eyebrow",
                 children: eyebrow
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 53,
+                lineNumber: 56,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                className: onNavy ? "text-white" : "",
+                className: `display display-rule ${center ? "mx-auto" : ""} ${colour}`,
                 children: title
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 54,
+                lineNumber: 57,
                 columnNumber: 7
             }, this),
             text ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                className: "mb-0 text-[1.05rem]",
+                className: "mt-6 mb-0 text-[1.05rem]",
                 children: text
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 55,
+                lineNumber: 58,
                 columnNumber: 15
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 50,
+        lineNumber: 55,
+        columnNumber: 5
+    }, this);
+}
+function ChevronMotif({ className = "", tone = "orange", flip = false }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "aria-hidden": true,
+        className: `chevron-motif pointer-events-none absolute ${tone === "light" ? "chevron-motif-light" : ""} ${flip ? "chevron-motif-flip" : ""} ${className}`
+    }, void 0, false, {
+        fileName: "[project]/src/components/ui.tsx",
+        lineNumber: 76,
         columnNumber: 5
     }, this);
 }
 function PageHero({ title, sub, crumbs, meta }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "relative overflow-hidden bg-navy text-[#B6BCD4]",
+        className: "dusk cut-br relative overflow-hidden text-[#AEB4D0]",
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                "aria-hidden": true,
-                className: "absolute inset-0 bg-[radial-gradient(760px_400px_at_85%_15%,rgba(245,79,27,.26),transparent_62%),radial-gradient(600px_340px_at_5%_95%,rgba(51,100,104,.34),transparent_60%)]"
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(ChevronMotif, {
+                className: "top-0 -right-28 h-full w-80 max-md:hidden"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 74,
+                lineNumber: 99,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -562,11 +577,11 @@ function PageHero({ title, sub, crumbs, meta }) {
                                 children: [
                                     c.href && n < crumbs.length - 1 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                         href: c.href,
-                                        className: "text-sand hover:text-white",
+                                        className: "text-amber hover:text-white",
                                         children: c.label
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui.tsx",
-                                        lineNumber: 83,
+                                        lineNumber: 105,
                                         columnNumber: 17
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         "aria-current": "page",
@@ -574,54 +589,54 @@ function PageHero({ title, sub, crumbs, meta }) {
                                         children: c.label
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui.tsx",
-                                        lineNumber: 87,
+                                        lineNumber: 109,
                                         columnNumber: 17
                                     }, this),
                                     n < crumbs.length - 1 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         children: "/"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui.tsx",
-                                        lineNumber: 91,
+                                        lineNumber: 113,
                                         columnNumber: 40
                                     }, this) : null
                                 ]
                             }, c.label, true, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 81,
+                                lineNumber: 103,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 79,
+                        lineNumber: 101,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                        className: "mb-3.5 text-white",
+                        className: "display display-rule text-white",
                         children: title
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 95,
+                        lineNumber: 117,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "mb-0 max-w-[65ch] text-[1.06rem]",
+                        className: "mt-6 mb-0 max-w-[62ch] text-[1.06rem]",
                         children: sub
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 96,
+                        lineNumber: 118,
                         columnNumber: 9
                     }, this),
                     meta
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 78,
+                lineNumber: 100,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 73,
+        lineNumber: 98,
         columnNumber: 5
     }, this);
 }
@@ -644,54 +659,54 @@ function PageHero({ title, sub, crumbs, meta }) {
                         d: "M70 90 L200 60 L340 110"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 110,
+                        lineNumber: 132,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M70 90 L140 200 L300 215"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 111,
+                        lineNumber: 133,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M200 60 L210 150 L300 215"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 112,
+                        lineNumber: 134,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M140 200 L210 150 L340 110"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 113,
+                        lineNumber: 135,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 109,
+                lineNumber: 131,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                 cx: "70",
                 cy: "90",
                 r: "24",
-                fill: "#F54F1B"
+                fill: "#E85308"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 115,
+                lineNumber: 137,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                 cx: "200",
                 cy: "60",
                 r: "19",
-                fill: "#E0DEAE"
+                fill: "#F7A42E"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 116,
+                lineNumber: 138,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -702,29 +717,29 @@ function PageHero({ title, sub, crumbs, meta }) {
                 opacity: ".92"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 117,
+                lineNumber: 139,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                 cx: "140",
                 cy: "200",
                 r: "19",
-                fill: "#E0DEAE",
+                fill: "#F7A42E",
                 opacity: ".85"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 118,
+                lineNumber: 140,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                 cx: "210",
                 cy: "150",
                 r: "26",
-                fill: "#F54F1B",
+                fill: "#E85308",
                 opacity: ".9"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 119,
+                lineNumber: 141,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -735,12 +750,12 @@ function PageHero({ title, sub, crumbs, meta }) {
                 opacity: ".8"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 120,
+                lineNumber: 142,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
                 fill: "none",
-                stroke: "#1E223D",
+                stroke: "#0B0F34",
                 strokeWidth: "2",
                 strokeLinecap: "round",
                 children: [
@@ -748,26 +763,26 @@ function PageHero({ title, sub, crumbs, meta }) {
                         d: "M62 92h16M62 86h11"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 122,
+                        lineNumber: 144,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M202 152h16M202 146h11"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 123,
+                        lineNumber: 145,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 121,
+                lineNumber: 143,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 108,
+        lineNumber: 130,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0)),
     route: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -784,27 +799,27 @@ function PageHero({ title, sub, crumbs, meta }) {
                 strokeDasharray: "9 9"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 129,
+                lineNumber: 151,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                 cx: "40",
                 cy: "220",
                 r: "14",
-                fill: "#E0DEAE"
+                fill: "#F7A42E"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 130,
+                lineNumber: 152,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
                 cx: "200",
                 cy: "90",
                 r: "17",
-                fill: "#F54F1B"
+                fill: "#E85308"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 131,
+                lineNumber: 153,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -814,7 +829,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                 fill: "#FFFFFF"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 132,
+                lineNumber: 154,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
@@ -828,7 +843,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "8"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 134,
+                        lineNumber: 156,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -839,13 +854,13 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "8"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 135,
+                        lineNumber: 157,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 133,
+                lineNumber: 155,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
@@ -859,40 +874,40 @@ function PageHero({ title, sub, crumbs, meta }) {
                         d: "M272 176h64"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 138,
+                        lineNumber: 160,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M272 164h40"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 139,
+                        lineNumber: 161,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M78 148h50"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 140,
+                        lineNumber: 162,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M78 138h30"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 141,
+                        lineNumber: 163,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 137,
+                lineNumber: 159,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 128,
+        lineNumber: 150,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0)),
     stack: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -914,7 +929,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "6"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 148,
+                        lineNumber: 170,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -925,7 +940,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "6"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 149,
+                        lineNumber: 171,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -936,17 +951,17 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "6"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 150,
+                        lineNumber: 172,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 147,
+                lineNumber: 169,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
-                fill: "#F54F1B",
+                fill: "#E85308",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
                         x: "54",
@@ -956,7 +971,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "4"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 153,
+                        lineNumber: 175,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -968,7 +983,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         opacity: ".85"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 154,
+                        lineNumber: 176,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -980,17 +995,17 @@ function PageHero({ title, sub, crumbs, meta }) {
                         opacity: ".7"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 155,
+                        lineNumber: 177,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 152,
+                lineNumber: 174,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
-                fill: "#E0DEAE",
+                fill: "#F7A42E",
                 opacity: ".8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -1001,7 +1016,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "3"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 158,
+                        lineNumber: 180,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -1012,7 +1027,7 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "3"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 159,
+                        lineNumber: 181,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("rect", {
@@ -1023,13 +1038,13 @@ function PageHero({ title, sub, crumbs, meta }) {
                         rx: "3"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 160,
+                        lineNumber: 182,
                         columnNumber: 9
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 157,
+                lineNumber: 179,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -1039,54 +1054,45 @@ function PageHero({ title, sub, crumbs, meta }) {
                 strokeLinecap: "round"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 162,
+                lineNumber: 184,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 146,
+        lineNumber: 168,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0))
 };
 function Visual({ kind = "network", note, badge }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "rounded-brand-lg relative grid min-h-[300px] place-items-center overflow-hidden bg-[linear-gradient(140deg,#1E223D_0%,#2C3159_55%,#336468_100%)] p-8 md:min-h-[380px]",
+        className: "dusk cut-tl relative grid min-h-[300px] place-items-center overflow-hidden p-8 md:min-h-[380px]",
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                "aria-hidden": true,
-                className: "absolute -top-22 -right-22 h-80 w-80 rotate-45 bg-orange opacity-20"
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(ChevronMotif, {
+                className: "top-0 -right-14 h-full w-44 opacity-95"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 178,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                "aria-hidden": true,
-                className: "absolute -bottom-17 -left-17 h-50 w-50 rotate-45 bg-sand opacity-15"
-            }, void 0, false, {
-                fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 179,
+                lineNumber: 200,
                 columnNumber: 7
             }, this),
             scenes[kind],
             note ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                className: "absolute bottom-5.5 left-5.5 z-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-[0.76rem] text-white backdrop-blur-sm",
+                className: "font-head absolute bottom-5.5 left-5.5 z-2 border-l-2 border-orange bg-white/10 px-3 py-1.5 text-[0.72rem] font-semibold tracking-[0.12em] text-white uppercase backdrop-blur-sm",
                 children: note
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 182,
+                lineNumber: 203,
                 columnNumber: 9
             }, this) : null,
             badge ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "rounded-brand shadow-lift absolute right-0 bottom-7 z-3 min-w-40 bg-white px-5.5 py-4.5 md:-right-3.5",
+                className: "shadow-lift absolute right-0 bottom-7 z-3 min-w-40 border-l-4 border-orange bg-white px-5.5 py-4.5 md:-right-3.5",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "font-head text-[1.9rem] leading-none font-bold text-navy",
+                        className: "font-head text-[1.9rem] leading-none font-extrabold text-navy",
                         children: badge[0]
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 188,
+                        lineNumber: 209,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1094,43 +1100,44 @@ function Visual({ kind = "network", note, badge }) {
                         children: badge[1]
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 189,
+                        lineNumber: 210,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 187,
+                lineNumber: 208,
                 columnNumber: 9
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 177,
+        lineNumber: 199,
         columnNumber: 5
     }, this);
 }
-function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what you move and where it hurts. We will come back with a written solution — modes, network, SLAs and a transparent rate card.", primary = {
+function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what you move and where it hurts. We will come back with a written solution: modes, network, SLAs and a transparent rate card.", primary = {
     label: "Request a quote",
     href: "/contact"
 } }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "relative overflow-hidden bg-orange text-white",
+        className: "cut-tl relative overflow-hidden bg-orange text-white",
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                "aria-hidden": true,
-                className: "absolute -top-40 -right-30 h-105 w-105 rotate-45 bg-white/10"
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(ChevronMotif, {
+                tone: "light",
+                className: "top-0 -right-16 h-full w-60 opacity-30 max-md:hidden"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 208,
+                lineNumber: 229,
                 columnNumber: 7
             }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                "aria-hidden": true,
-                className: "absolute -bottom-37 -left-27 h-65 w-65 rotate-45 bg-navy/15"
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(ChevronMotif, {
+                tone: "light",
+                flip: true,
+                className: "top-0 -left-20 h-full w-48 opacity-18 max-lg:hidden"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 209,
+                lineNumber: 230,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1139,11 +1146,11 @@ function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what 
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "mb-2 text-white",
+                                className: "display mb-3 text-white",
                                 children: title
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 212,
+                                lineNumber: 233,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1151,13 +1158,13 @@ function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what 
                                 children: text
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 213,
+                                lineNumber: 234,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 211,
+                        lineNumber: 232,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1173,13 +1180,13 @@ function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what 
                                         name: "arrowRight"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui.tsx",
-                                        lineNumber: 217,
+                                        lineNumber: 238,
                                         columnNumber: 29
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 216,
+                                lineNumber: 237,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1190,7 +1197,7 @@ function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what 
                                         name: "phone"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui.tsx",
-                                        lineNumber: 220,
+                                        lineNumber: 241,
                                         columnNumber: 13
                                     }, this),
                                     " ",
@@ -1198,25 +1205,25 @@ function CtaBand({ title = "Let's map your supply chain.", text = "Tell us what 
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 219,
+                                lineNumber: 240,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 215,
+                        lineNumber: 236,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 210,
+                lineNumber: 231,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 207,
+        lineNumber: 228,
         columnNumber: 5
     }, this);
 }
@@ -1228,19 +1235,19 @@ function Steps({ items }) {
                 className: "step-connector relative pt-3.5",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: "font-head mb-2.5 block text-[2.6rem] leading-none font-bold text-orange opacity-22",
+                        className: "font-head mb-2.5 block text-[2.6rem] leading-none font-extrabold text-orange opacity-30",
                         children: String(n + 1).padStart(2, "0")
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 234,
+                        lineNumber: 255,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                        className: "mb-2 text-[1.1rem]",
+                        className: "display mb-2.5 text-[1.05rem]",
                         children: title
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 237,
+                        lineNumber: 258,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1248,18 +1255,18 @@ function Steps({ items }) {
                         children: text
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 238,
+                        lineNumber: 259,
                         columnNumber: 11
                     }, this)
                 ]
             }, title, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 233,
+                lineNumber: 254,
                 columnNumber: 9
             }, this))
     }, void 0, false, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 231,
+        lineNumber: 252,
         columnNumber: 5
     }, this);
 }
@@ -1267,32 +1274,32 @@ function CheckGrid({ items, className = "" }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
         className: `m-0 grid list-none gap-3.5 p-0 sm:grid-cols-2 ${className}`,
         children: items.map((c)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                className: "flex items-start gap-3 rounded-[10px] bg-surface-alt px-4 py-3.5 text-[0.94rem]",
+                className: "flex items-start gap-3 border-l-2 border-line bg-surface-alt px-4 py-3.5 text-[0.94rem]",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         name: "check",
                         className: "mt-1 h-4.5 w-4.5 shrink-0 text-orange"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 251,
+                        lineNumber: 272,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         children: c
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 252,
+                        lineNumber: 273,
                         columnNumber: 11
                     }, this)
                 ]
             }, c, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 250,
+                lineNumber: 271,
                 columnNumber: 9
             }, this))
     }, void 0, false, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 248,
+        lineNumber: 269,
         columnNumber: 5
     }, this);
 }
@@ -1303,28 +1310,28 @@ function FeatureList({ items, onNavy = false }) {
                 className: "flex gap-3.5",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: "mt-0.5 grid h-6.5 w-6.5 shrink-0 place-items-center rounded-full bg-orange text-white",
+                        className: "mt-0.5 grid h-7 w-7 shrink-0 place-items-center bg-orange text-white",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                             name: "check",
                             className: "h-3.5 w-3.5"
                         }, void 0, false, {
                             fileName: "[project]/src/components/ui.tsx",
-                            lineNumber: 266,
+                            lineNumber: 287,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 265,
+                        lineNumber: 286,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                className: `font-head mb-0.5 block text-base ${onNavy ? "text-white" : "text-ink"}`,
+                                className: `font-head mb-1 block text-[0.97rem] font-bold tracking-[0.01em] uppercase ${onNavy ? "text-white" : "text-ink"}`,
                                 children: title
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 269,
+                                lineNumber: 290,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1332,24 +1339,24 @@ function FeatureList({ items, onNavy = false }) {
                                 children: text
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ui.tsx",
-                                lineNumber: 272,
+                                lineNumber: 293,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ui.tsx",
-                        lineNumber: 268,
+                        lineNumber: 289,
                         columnNumber: 11
                     }, this)
                 ]
             }, title, true, {
                 fileName: "[project]/src/components/ui.tsx",
-                lineNumber: 264,
+                lineNumber: 285,
                 columnNumber: 9
             }, this))
     }, void 0, false, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 262,
+        lineNumber: 283,
         columnNumber: 5
     }, this);
 }
@@ -1364,7 +1371,7 @@ function SpecTable({ rows }) {
                             children: k
                         }, void 0, false, {
                             fileName: "[project]/src/components/ui.tsx",
-                            lineNumber: 287,
+                            lineNumber: 308,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1372,23 +1379,23 @@ function SpecTable({ rows }) {
                             children: v
                         }, void 0, false, {
                             fileName: "[project]/src/components/ui.tsx",
-                            lineNumber: 290,
+                            lineNumber: 311,
                             columnNumber: 13
                         }, this)
                     ]
                 }, k, true, {
                     fileName: "[project]/src/components/ui.tsx",
-                    lineNumber: 286,
+                    lineNumber: 307,
                     columnNumber: 11
                 }, this))
         }, void 0, false, {
             fileName: "[project]/src/components/ui.tsx",
-            lineNumber: 284,
+            lineNumber: 305,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/ui.tsx",
-        lineNumber: 283,
+        lineNumber: 304,
         columnNumber: 5
     }, this);
 }

@@ -8,7 +8,7 @@ import { services } from "@/content/services";
 /**
  * The site is statically hosted, so there is no server to post to by default.
  *
- * Set NEXT_PUBLIC_FORM_ENDPOINT (Formspree, Getform, Basin, your own API —
+ * Set NEXT_PUBLIC_FORM_ENDPOINT (Formspree, Getform, Basin, your own API,
  * anything that accepts a JSON POST) and the form submits there. With no
  * endpoint configured it falls back to opening the visitor's mail client with
  * the enquiry pre-filled, so the form is usable from day one.
@@ -41,7 +41,7 @@ export default function ContactForm() {
         form.reset();
         setStatus({
           kind: "sent",
-          message: "Thanks — your enquiry is with us. We reply within one working day.",
+          message: "Thanks, your enquiry is with us. We reply within one working day.",
         });
       } catch {
         setStatus({
@@ -59,7 +59,7 @@ export default function ContactForm() {
 
     window.location.href =
       `mailto:${site.email}` +
-      `?subject=${encodeURIComponent(`Website enquiry — ${data.Service || "General"}`)}` +
+      `?subject=${encodeURIComponent(`Website enquiry: ${data.Service || "General"}`)}` +
       `&body=${encodeURIComponent(body)}`;
 
     setStatus({
@@ -108,7 +108,7 @@ export default function ContactForm() {
         <div className="mt-4.5">
           <label className={labelCls} htmlFor="f-service">Service required</label>
           <select className={inputCls} id="f-service" name="Service" defaultValue="">
-            <option value="">Not sure yet — advise me</option>
+            <option value="">Not sure yet, advise me</option>
             {services.map((s) => (
               <option key={s.slug}>{s.title}</option>
             ))}
@@ -145,7 +145,7 @@ export default function ContactForm() {
             className={`mt-4 rounded-[10px] border px-4 py-3 text-[0.9rem] ${
               status.kind === "error"
                 ? "border-orange/40 bg-orange-100 text-orange-600"
-                : "border-[#BFD6D7] bg-teal-100 text-teal"
+                : "border-ok/30 bg-ok-100 text-ok"
             }`}
           >
             {status.message}

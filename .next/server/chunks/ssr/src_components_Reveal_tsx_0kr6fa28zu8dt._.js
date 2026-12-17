@@ -1,0 +1,3 @@
+module.exports=[349,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.s(["default",0,function({children:a,as:d="div",delay:e=0,className:f=""}){let g=(0,c.useRef)(null),[h,i]=(0,c.useState)(!1),[j,k]=(0,c.useState)(!1);return(0,c.useEffect)(()=>{let a=g.current;if(!a)return;if("u"<typeof IntersectionObserver)return void k(!0);i(!0);let b=new IntersectionObserver(a=>{a.forEach(a=>{a.isIntersecting&&(k(!0),b.unobserve(a.target))})},{rootMargin:"0px 0px -60px 0px",threshold:.08});return b.observe(a),()=>b.disconnect()},[]),(0,b.jsx)(d,{ref:g,style:{transitionDelay:`${e}ms`},className:`${h?"reveal":""} ${j?"is-in":""} ${f}`,children:a})}])}];
+
+//# sourceMappingURL=src_components_Reveal_tsx_0kr6fa28zu8dt._.js.map

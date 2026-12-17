@@ -26,13 +26,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.baseUrl),
   title: {
-    default: `${site.name} — End-to-End Logistics & Supply Chain Solutions in India`,
+    default: `${site.name} | End-to-End Logistics & Supply Chain Solutions in India`,
     template: `%s | ${site.name}`,
   },
   description:
-    `${site.name} delivers end-to-end logistics and supply chain solutions — freight ` +
-    `forwarding, warehousing, transportation, cold chain, courier, reverse logistics, ` +
-    `procurement and vendor management. Excellence in every delivery.`,
+    `${site.name} delivers end-to-end logistics and supply chain solutions: freight ` +
+    `forwarding, warehousing, transportation, cold chain, specialised cargo handling, ` +
+    `courier, reverse logistics, procurement and vendor management. ` +
+    `Excellence in every delivery.`,
   openGraph: {
     type: "website",
     siteName: site.name,

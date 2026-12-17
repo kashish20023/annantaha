@@ -7,6 +7,5 @@
   "/insights/page": "app/insights/page.js",
   "/page": "app/page.js",
   "/services/[slug]/page": "app/services/[slug]/page.js",
-  "/services/page": "app/services/page.js",
-  "/tracking/page": "app/tracking/page.js"
+  "/services/page": "app/services/page.js"
 }

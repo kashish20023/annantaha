@@ -19,7 +19,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$services$2
 /**
  * The site is statically hosted, so there is no server to post to by default.
  *
- * Set NEXT_PUBLIC_FORM_ENDPOINT (Formspree, Getform, Basin, your own API —
+ * Set NEXT_PUBLIC_FORM_ENDPOINT (Formspree, Getform, Basin, your own API,
  * anything that accepts a JSON POST) and the form submits there. With no
  * endpoint configured it falls back to opening the visitor's mail client with
  * the enquiry pre-filled, so the form is usable from day one.
@@ -51,7 +51,7 @@ function ContactForm() {
                 form.reset();
                 setStatus({
                     kind: "sent",
-                    message: "Thanks — your enquiry is with us. We reply within one working day."
+                    message: "Thanks, your enquiry is with us. We reply within one working day."
                 });
             } catch  {
                 setStatus({
@@ -62,7 +62,7 @@ function ContactForm() {
             return;
         }
         const body = Object.entries(data).filter(([, v])=>v.trim()).map(([k, v])=>`${k}: ${v}`).join("\n");
-        window.location.href = `mailto:${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["site"].email}` + `?subject=${encodeURIComponent(`Website enquiry — ${data.Service || "General"}`)}` + `&body=${encodeURIComponent(body)}`;
+        window.location.href = `mailto:${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["site"].email}` + `?subject=${encodeURIComponent(`Website enquiry: ${data.Service || "General"}`)}` + `&body=${encodeURIComponent(body)}`;
         setStatus({
             kind: "sent",
             message: `Opening your email app with the enquiry ready to send. If nothing happens, write to us at ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["site"].email}.`
@@ -274,7 +274,7 @@ function ContactForm() {
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                         value: "",
-                                        children: "Not sure yet — advise me"
+                                        children: "Not sure yet, advise me"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ContactForm.tsx",
                                         lineNumber: 111,
@@ -374,7 +374,7 @@ function ContactForm() {
                     }, this),
                     status.message ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         role: "status",
-                        className: `mt-4 rounded-[10px] border px-4 py-3 text-[0.9rem] ${status.kind === "error" ? "border-orange/40 bg-orange-100 text-orange-600" : "border-[#BFD6D7] bg-teal-100 text-teal"}`,
+                        className: `mt-4 rounded-[10px] border px-4 py-3 text-[0.9rem] ${status.kind === "error" ? "border-orange/40 bg-orange-100 text-orange-600" : "border-ok/30 bg-ok-100 text-ok"}`,
                         children: status.message
                     }, void 0, false, {
                         fileName: "[project]/src/components/ContactForm.tsx",

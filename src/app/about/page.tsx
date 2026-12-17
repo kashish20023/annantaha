@@ -17,23 +17,23 @@ import { process, site, why } from "@/content/site";
 const crumbs = [{ label: "Home", href: "/" }, { label: "About", href: "/about" }];
 
 export const metadata: Metadata = {
-  title: "About — End-to-End Logistics Company in Jaipur, India",
+  title: "About Us: End-to-End Logistics Company in Jaipur, India",
   description:
     `${site.name} is an end-to-end logistics and supply chain company based in Jaipur, ` +
-    `serving BFSI, pharma, FMCG, alcobev, oil & gas, e-commerce, automotive and agriculture ` +
-    `across India.`,
+    `serving BFSI, pharma, FMCG, alcobev, oil & gas, e-commerce, automotive, manufacturing, ` +
+    `electronics and agriculture across India.`,
   alternates: { canonical: "/about" },
 };
 
 const values: [string, string, "target" | "award" | "shield"][] = [
   [
     "Our mission",
-    "To simplify our clients' supply chains by taking end-to-end responsibility — so their teams can spend their attention on their business rather than on coordinating ours.",
+    "To simplify our clients' supply chains by taking end-to-end responsibility, so their teams can spend their attention on their business rather than on coordinating ours.",
     "target",
   ],
   [
     "Our promise",
-    "Excellence in every delivery. Not a slogan on a truck — a commitment that every consignment is handled, documented and delivered the way we said it would be.",
+    "Excellence in every delivery. Not a slogan on a truck, but a commitment that every consignment is handled, documented and delivered the way we said it would be.",
     "award",
   ],
   [
@@ -50,7 +50,7 @@ export default function AboutPage() {
 
       <PageHero
         title={`About ${site.name}`}
-        sub="A logistics company built to take responsibility for the whole supply chain — procurement to delivery, and everything that comes back."
+        sub="A logistics company built to take responsibility for the whole supply chain, from procurement to delivery and everything that comes back."
         crumbs={crumbs}
       />
 
@@ -58,25 +58,33 @@ export default function AboutPage() {
         <div className="grid items-center gap-8 lg:grid-cols-[1.15fr_.85fr] md:gap-16">
           <div>
             <span className="eyebrow">Our story</span>
-            <h2>Founded to close the gaps nobody owns</h2>
-            <p className="text-[1.1rem]">
+            <h2 className="display display-rule">Beyond moving goods</h2>
+            <p className="mt-6 text-[1.08rem]">
+              Logistics is about what happens before the journey begins, what happens along the
+              way and what becomes possible when everything comes together. {site.name} was
+              founded to own all three.
+            </p>
+            <p>
               {site.name} was started by {site.founder} after years of watching the same pattern
               repeat: competent vendors, each doing their part correctly, and a supply chain that
               still lost time and money in the handoffs between them.
             </p>
             <p>
               The response was to stop selling individual services and start taking responsibility
-              for the whole flow — procurement through delivery, and the reverse journey when goods
+              for the whole flow, from procurement through delivery, and the reverse journey when goods
               come back. One accountable partner, with the authority to make trade-offs across the
               chain rather than optimising one leg at the expense of another.
             </p>
             <p>
               From our base in Jaipur we work across India&apos;s major corridors, serving regulated
-              and sensitive categories — pharmaceuticals, alcobev, banking assets, lubricants —
-              alongside high-velocity FMCG and e-commerce distribution.
+              and sensitive categories such as pharmaceuticals, alcobev, banking assets and
+              lubricants, alongside high-velocity FMCG and e-commerce distribution.
             </p>
+            <a href={site.brochure} download className="btn btn-outline mt-6">
+              <Icon name="package" /> Download company profile (PDF)
+            </a>
           </div>
-          <Visual kind="stack" note="Jaipur, Rajasthan" badge={["8+", "Industries served"]} />
+          <Visual kind="stack" note="Jaipur, Rajasthan" badge={["10+", "Industries served"]} />
         </div>
       </Section>
 
@@ -86,12 +94,12 @@ export default function AboutPage() {
             <Reveal
               key={title}
               delay={n * 70}
-              className="rounded-brand border border-line bg-white px-6.5 py-7.5"
+              className="border-t-4 border-t-orange border-r border-b border-l border-line bg-white px-6.5 py-7.5"
             >
-              <div className="mb-5 grid h-14 w-14 place-items-center rounded-[14px] bg-orange-100 text-orange">
+              <div className="mb-5 grid h-13 w-13 place-items-center bg-orange text-white">
                 <Icon name={icon} className="h-6.5 w-6.5" />
               </div>
-              <h3 className="mb-2.5 text-[1.18rem]">{title}</h3>
+              <h3 className="display mb-2.5 text-[1.05rem]">{title}</h3>
               <p className="mb-0 text-[0.95rem]">{text}</p>
             </Reveal>
           ))}
@@ -102,14 +110,14 @@ export default function AboutPage() {
         <div className="grid items-center gap-8 lg:grid-cols-2 md:gap-16">
           <div>
             <span className="eyebrow">What we commit to</span>
-            <h2 className="text-white">Six commitments, measured rather than asserted</h2>
+            <h2 className="display display-rule mb-7 text-white">Six commitments, measured not asserted</h2>
             <FeatureList items={why} onNavy />
           </div>
           <Visual kind="network" note="One accountable partner" />
         </div>
       </Section>
 
-      <Section tone="ivory">
+      <Section tone="tint">
         <SectionHead eyebrow="How we work" title="From first conversation to quarterly review" />
         <Steps items={process} />
       </Section>
@@ -117,11 +125,11 @@ export default function AboutPage() {
       <Section>
         <SectionHead center eyebrow="Leadership" title="Who you will be dealing with" />
         <div className="grid gap-6.5 md:grid-cols-3">
-          <Reveal className="rounded-brand border border-line bg-white px-6.5 py-7.5">
-            <div className="mb-5 grid h-14 w-14 place-items-center rounded-[14px] bg-orange-100 text-orange">
+          <Reveal className="border-t-4 border-t-orange border-r border-b border-l border-line bg-white px-6.5 py-7.5">
+            <div className="mb-5 grid h-13 w-13 place-items-center bg-orange text-white">
               <Icon name="briefcase" className="h-6.5 w-6.5" />
             </div>
-            <h3 className="mb-1.5 text-[1.18rem]">{site.founder}</h3>
+            <h3 className="display mb-1.5 text-[1.05rem]">{site.founder}</h3>
             <p className="mb-2.5 font-semibold text-orange">{site.founderRole}</p>
             <p className="text-[0.95rem]">
               Leads the business and stays close to operations. For accounts of any size, escalation
@@ -135,25 +143,25 @@ export default function AboutPage() {
             </Link>
           </Reveal>
 
-          <Reveal delay={70} className="rounded-brand border border-line bg-white px-6.5 py-7.5">
-            <div className="mb-5 grid h-14 w-14 place-items-center rounded-[14px] bg-orange-100 text-orange">
+          <Reveal delay={70} className="border-t-4 border-t-orange border-r border-b border-l border-line bg-white px-6.5 py-7.5">
+            <div className="mb-5 grid h-13 w-13 place-items-center bg-orange text-white">
               <Icon name="headset" className="h-6.5 w-6.5" />
             </div>
-            <h3 className="mb-2.5 text-[1.18rem]">Operations &amp; control tower</h3>
+            <h3 className="display mb-2.5 text-[1.05rem]">Operations &amp; control tower</h3>
             <p className="mb-0 text-[0.95rem]">
               A named coordinator per account, backed by a 24/7 desk that tracks milestones and
               raises exceptions before they reach your customer.
             </p>
           </Reveal>
 
-          <Reveal delay={140} className="rounded-brand border border-line bg-white px-6.5 py-7.5">
-            <div className="mb-5 grid h-14 w-14 place-items-center rounded-[14px] bg-orange-100 text-orange">
+          <Reveal delay={140} className="border-t-4 border-t-orange border-r border-b border-l border-line bg-white px-6.5 py-7.5">
+            <div className="mb-5 grid h-13 w-13 place-items-center bg-orange text-white">
               <Icon name="shield" className="h-6.5 w-6.5" />
             </div>
-            <h3 className="mb-2.5 text-[1.18rem]">Compliance &amp; documentation</h3>
+            <h3 className="display mb-2.5 text-[1.05rem]">Compliance &amp; documentation</h3>
             <p className="mb-0 text-[0.95rem]">
               Permits, customs paperwork, e-way bills, temperature records and chain-of-custody
-              documents — prepared and checked before cargo moves.
+              documents, prepared and checked before cargo moves.
             </p>
           </Reveal>
         </div>
@@ -161,7 +169,7 @@ export default function AboutPage() {
 
       <CtaBand
         title="Want to see what this looks like for your business?"
-        text="We will review your current flow and come back with a written assessment — where the cost is, what we would change and what it would save."
+        text="We will review your current flow and come back with a written assessment: where the cost is, what we would change and what it would save."
       />
     </>
   );

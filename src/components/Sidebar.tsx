@@ -56,7 +56,7 @@ export default function Sidebar({
         <h4 className="mb-3.5 text-base text-white">Need this costed?</h4>
         <p className="text-[0.92rem]">
           Send us your lanes, volumes and delivery windows. You get a written solution with a
-          transparent rate card — not a phone estimate.
+          transparent rate card, not a phone estimate.
         </p>
         <Link href="/contact" className="btn btn-primary">
           Request a quote <Icon name="arrowRight" />

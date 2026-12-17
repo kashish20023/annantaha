@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/careers/page": "/careers",
+  "/contact/page": "/contact",
+  "/industries/[slug]/page": "/industries/[slug]",
+  "/industries/page": "/industries",
+  "/insights/[slug]/page": "/insights/[slug]",
+  "/insights/page": "/insights",
+  "/page": "/",
+  "/robots.txt/route": "/robots.txt",
+  "/services/[slug]/page": "/services/[slug]",
+  "/services/page": "/services",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/tracking/page": "/tracking"
+}

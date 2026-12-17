@@ -94,10 +94,10 @@ export default function Header() {
                           setOpenGroup((g) => (g === item.label ? null : item.label));
                         }
                       }}
-                      className={`flex items-center gap-1.5 rounded-lg px-3.5 py-2.5 font-head text-[0.94rem] font-medium transition-colors max-lg:justify-between max-lg:rounded-none max-lg:border-b max-lg:border-line max-lg:px-2.5 max-lg:py-3.5 ${
+                      className={`font-head flex items-center gap-1.5 border-b-2 px-3.5 py-2.5 text-[0.94rem] font-semibold transition-colors max-lg:justify-between max-lg:border-b max-lg:border-line max-lg:px-2.5 max-lg:py-3.5 ${
                         isActive(item.href)
-                          ? "bg-orange-100 text-orange"
-                          : "text-navy hover:bg-orange-100 hover:text-orange"
+                          ? "border-orange text-orange max-lg:border-line"
+                          : "border-transparent text-navy hover:border-orange hover:text-orange max-lg:border-line"
                       }`}
                     >
                       {item.label}
@@ -136,10 +136,10 @@ export default function Header() {
                 ) : (
                   <Link
                     href={item.href}
-                    className={`flex items-center rounded-lg px-3.5 py-2.5 font-head text-[0.94rem] font-medium transition-colors max-lg:rounded-none max-lg:border-b max-lg:border-line max-lg:px-2.5 max-lg:py-3.5 ${
+                    className={`font-head flex items-center border-b-2 px-3.5 py-2.5 text-[0.94rem] font-semibold transition-colors max-lg:border-b max-lg:border-line max-lg:px-2.5 max-lg:py-3.5 ${
                       isActive(item.href)
-                        ? "bg-orange-100 text-orange"
-                        : "text-navy hover:bg-orange-100 hover:text-orange"
+                        ? "border-orange text-orange max-lg:border-line"
+                        : "border-transparent text-navy hover:border-orange hover:text-orange max-lg:border-line"
                     }`}
                   >
                     {item.label}

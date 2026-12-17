@@ -9,7 +9,7 @@ import type { IconName } from "@/content/types";
 const crumbs = [{ label: "Home", href: "/" }, { label: "Contact", href: "/contact" }];
 
 export const metadata: Metadata = {
-  title: "Contact — Logistics Company in Jaipur, India",
+  title: "Contact: Logistics Company in Jaipur, India",
   description:
     `Contact ${site.name} for logistics and supply chain solutions. Call ${site.phone}, ` +
     `email ${site.email}, or send an enquiry for a written quote within one working day.`,
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 const nextSteps: [string, string][] = [
   ["You send the brief", "Commodity, lanes, volumes, frequency and any compliance requirements."],
-  ["We come back in writing", "Mode options, network plan, SLAs and a transparent rate card — usually within one working day."],
+  ["We come back in writing", "Mode options, network plan, SLAs and a transparent rate card, usually within one working day."],
   ["We agree the detail", "Scope, KPIs, escalation path and reporting format, documented before anything moves."],
   ["We mobilise", "A named coordinator takes over, with a documented handover and the first review date set."],
 ];
@@ -63,7 +63,7 @@ export default function ContactPage() {
 
       <PageHero
         title={`Contact ${site.name}`}
-        sub="Tell us what you move and where it hurts. One working day for a written response — no call-centre loop."
+        sub="Tell us what you move and where it hurts. One working day for a written response. No call-centre loop."
         crumbs={crumbs}
       />
 

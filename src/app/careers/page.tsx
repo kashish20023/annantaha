@@ -8,7 +8,7 @@ import { site } from "@/content/site";
 const crumbs = [{ label: "Home", href: "/" }, { label: "Careers", href: "/careers" }];
 
 export const metadata: Metadata = {
-  title: "Careers — Logistics Jobs in Jaipur",
+  title: "Careers: Logistics Jobs in Jaipur",
   description:
     `Join ${site.name}. Open roles in operations, warehousing, cold chain, business ` +
     `development, vendor management and accounts in Jaipur, Rajasthan.`,
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const roles: [string, string, string][] = [
-  ["Operations Coordinator", "Jaipur", "Own a set of accounts end to end — bookings, vehicle planning, exception handling and the daily call with clients."],
+  ["Operations Coordinator", "Jaipur", "Own a set of accounts end to end: bookings, vehicle planning, exception handling and the daily call with clients."],
   ["Warehouse Supervisor", "Jaipur / Client sites", "Run inbound verification, binning discipline, cycle counts and dispatch accuracy on the floor."],
   ["Business Development Manager", "Jaipur / Remote", "Build relationships with shippers in FMCG, pharma and manufacturing. Consultative, not transactional."],
   ["Cold Chain Executive", "Jaipur", "Own temperature-controlled movements: pre-cooling protocol, monitoring, excursion response and audit documentation."],
@@ -47,8 +47,8 @@ export default function CareersPage() {
             </p>
             <p>
               We hire for that. If you are the kind of person who follows up before being chased,
-              writes things down, and would rather deliver bad news early than explain it late —
-              you will do well here.
+              writes things down, and would rather deliver bad news early than explain it late, you
+              will do well here.
             </p>
             <p>
               We are a growing team, which means scope expands quickly for people who take
@@ -81,7 +81,7 @@ export default function CareersPage() {
               <p className="mb-2.5 text-[0.86rem] font-semibold text-orange">{location}</p>
               <p className="mb-4 text-[0.95rem]">{text}</p>
               <a
-                href={`mailto:${site.email}?subject=${encodeURIComponent(`Application — ${title}`)}`}
+                href={`mailto:${site.email}?subject=${encodeURIComponent(`Application: ${title}`)}`}
                 className="font-head mt-auto inline-flex items-center gap-2 text-[0.88rem] font-semibold text-navy group-hover:text-orange"
               >
                 Apply for this role
@@ -108,7 +108,7 @@ export default function CareersPage() {
       </Section>
 
       <CtaBand
-        title="Not looking for a job — looking for a logistics partner?"
+        title="Not looking for a job, but for a logistics partner?"
         text="That is the other half of what we do. Send us your requirement and we will come back with a written solution."
       />
     </>

@@ -31,14 +31,13 @@ function HomePage() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "relative overflow-hidden bg-navy text-[#C9CEE2]",
+                className: "dusk relative overflow-hidden text-[#AEB4D0]",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        "aria-hidden": true,
-                        className: "absolute inset-0 bg-[radial-gradient(900px_480px_at_78%_22%,rgba(245,79,27,.30),transparent_62%),radial-gradient(700px_420px_at_8%_92%,rgba(51,100,104,.40),transparent_60%)]"
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["ChevronMotif"], {
+                        className: "top-0 -right-32 bottom-[108px] w-[26rem] max-lg:hidden"
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 24,
+                        lineNumber: 25,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -48,87 +47,42 @@ function HomePage() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "mb-5.5 flex flex-wrap gap-2.5",
-                                            children: [
-                                                [
-                                                    "headset",
-                                                    "24/7 control tower"
-                                                ],
-                                                [
-                                                    "globe",
-                                                    "Pan-India network"
-                                                ],
-                                                [
-                                                    "shield",
-                                                    "Insured cargo"
-                                                ]
-                                            ].map(([icon, label])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/8 px-3.5 py-1.5 text-[0.8rem] font-medium text-[#DDE1F0]",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                                                            name: icon,
-                                                            className: "h-3.5 w-3.5 text-orange"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/app/page.tsx",
-                                                            lineNumber: 42,
-                                                            columnNumber: 21
-                                                        }, this),
-                                                        label
-                                                    ]
-                                                }, label, true, {
-                                                    fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 38,
-                                                    columnNumber: 19
-                                                }, this))
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 32,
-                                            columnNumber: 15
-                                        }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                            className: "mb-5 text-white",
+                                            className: "display mb-6 text-orange",
                                             children: [
                                                 __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].h1Top,
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
-                                                    fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 50,
-                                                    columnNumber: 17
-                                                }, this),
-                                                __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].h1Mid,
-                                                " ",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "block text-orange",
+                                                    className: "block text-white",
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].h1Accent
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 51,
-                                                    columnNumber: 30
+                                                    lineNumber: 32,
+                                                    columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 48,
+                                            lineNumber: 30,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            className: "font-head mb-3.5 text-[1.12rem] font-semibold text-sand italic",
-                                            children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].kicker
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 54,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            className: "max-w-[50ch] text-[1.1rem] text-[#B6BCD4]",
+                                            className: "max-w-[48ch] border-l-4 border-orange pl-5 text-[1.05rem] text-[#B6BCD4]",
                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].body
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 57,
+                                            lineNumber: 35,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            className: "font-head mt-6 text-[1.02rem] font-bold text-white uppercase",
+                                            children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].kicker
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/page.tsx",
+                                            lineNumber: 39,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "mt-7.5 flex flex-wrap gap-3.5",
+                                            className: "mt-8 flex flex-wrap gap-3.5",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                                     href: "/contact",
@@ -139,13 +93,13 @@ function HomePage() {
                                                             name: "arrowRight"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/page.tsx",
-                                                            lineNumber: 61,
+                                                            lineNumber: 45,
                                                             columnNumber: 36
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 60,
+                                                    lineNumber: 44,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -154,116 +108,114 @@ function HomePage() {
                                                     children: "Explore services"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 63,
+                                                    lineNumber: 47,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 59,
+                                            lineNumber: 43,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 31,
+                                    lineNumber: 29,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "rounded-brand-lg border border-white/15 bg-white/6 p-7 backdrop-blur-sm",
+                                    className: "relative border-t-4 border-orange bg-navy/85 p-7 backdrop-blur-md",
                                     children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                            className: "mb-4.5 flex items-center gap-2.5 text-[1.05rem] text-white",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                                                    name: "layers",
-                                                    className: "h-5 w-5 text-orange"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 72,
-                                                    columnNumber: 17
-                                                }, this),
-                                                "What we handle"
-                                            ]
-                                        }, void 0, true, {
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                            className: "display mb-1.5 text-[1.15rem] text-white",
+                                            children: "What we bring together"
+                                        }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 71,
+                                            lineNumber: 55,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            className: "mb-5 text-[0.86rem] text-[#9FA7C6]",
+                                            children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["hero"].sub
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/page.tsx",
+                                            lineNumber: 58,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "grid gap-2.5 sm:grid-cols-2",
                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$services$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["services"].slice(0, 8).map((s)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                                     href: `/services/${s.slug}`,
-                                                    className: "flex items-center gap-2.5 rounded-[10px] border border-white/10 bg-white/5 px-3.5 py-3 text-[0.85rem] leading-tight font-medium text-[#DDE1F0] transition-colors hover:border-orange/50 hover:bg-orange/16 hover:text-white",
+                                                    className: "flex items-center gap-2.5 border-l-2 border-white/20 bg-white/6 px-3.5 py-3 text-[0.84rem] leading-tight font-medium text-[#DDE1F0] transition-colors hover:border-orange hover:bg-orange/20 hover:text-white",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                                             name: s.icon,
                                                             className: "h-4.5 w-4.5 shrink-0 text-orange"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/page.tsx",
-                                                            lineNumber: 82,
+                                                            lineNumber: 66,
                                                             columnNumber: 21
                                                         }, this),
                                                         s.title
                                                     ]
                                                 }, s.slug, true, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 77,
+                                                    lineNumber: 61,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 75,
+                                            lineNumber: 59,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "mt-4.5 mb-0",
                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                                 href: "/services",
-                                                className: "text-[0.9rem] text-sand hover:text-white",
-                                                children: "+ Lubricant logistics and ATM movement →"
+                                                className: "font-head text-[0.8rem] font-bold tracking-[0.08em] text-amber uppercase hover:text-white",
+                                                children: "+ Vendor management, lubricant logistics and ATM movement →"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/page.tsx",
-                                                lineNumber: 88,
+                                                lineNumber: 72,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 87,
+                                            lineNumber: 71,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 70,
+                                    lineNumber: 54,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 30,
+                            lineNumber: 28,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 29,
+                        lineNumber: 27,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "wrap relative z-2",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "grid grid-cols-2 border-t border-white/12 lg:grid-cols-4",
+                            className: "relative z-3 grid grid-cols-2 border-t border-white/12 bg-navy/80 backdrop-blur-sm lg:grid-cols-4",
                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["stats"].map((s, n)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: `px-5 py-6.5 text-center ${n < 3 ? "lg:border-r lg:border-white/10" : ""} ${n % 2 === 0 ? "max-lg:border-r max-lg:border-white/10" : ""} ${n < 2 ? "max-lg:border-b max-lg:border-white/10" : ""}`,
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "font-head text-[clamp(1.7rem,1.2rem+1.5vw,2.4rem)] leading-none font-bold text-white",
+                                            className: "font-head text-[clamp(1.7rem,1.2rem+1.5vw,2.4rem)] leading-none font-extrabold text-white",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Counter$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                                     value: s.num
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 109,
+                                                    lineNumber: 96,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -271,75 +223,75 @@ function HomePage() {
                                                     children: s.suffix
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 110,
+                                                    lineNumber: 97,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 108,
+                                            lineNumber: 95,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "mt-2 text-[0.82rem] text-[#9FA7C6]",
+                                            className: "mt-2 text-[0.8rem] text-[#9FA7C6]",
                                             children: s.label
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 112,
+                                            lineNumber: 99,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, s.label, true, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 100,
+                                    lineNumber: 87,
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 98,
+                            lineNumber: 85,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 97,
+                        lineNumber: 84,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 23,
+                lineNumber: 24,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "bg-surface-alt py-7",
+                className: "border-b border-line bg-white",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "wrap flex flex-wrap justify-center gap-3.5",
-                    children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["trust"].map((t)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                            className: "inline-flex items-center gap-2.5 rounded-full border border-line bg-white px-5 py-2.5 text-[0.88rem] font-medium text-navy",
+                    className: "wrap grid sm:grid-cols-2 lg:grid-cols-3",
+                    children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["trust"].map((t, n)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: `flex items-center gap-3 py-4.5 text-[0.86rem] font-medium text-navy lg:px-6 ${n % 3 !== 2 ? "lg:border-r lg:border-line" : ""} ${n < __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["trust"].length - (__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["trust"].length % 3 || 3) ? "lg:border-b lg:border-line" : ""}`,
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                     name: "check",
-                                    className: "h-4 w-4 text-teal"
+                                    className: "h-4 w-4 shrink-0 text-orange"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 127,
+                                    lineNumber: 116,
                                     columnNumber: 15
                                 }, this),
                                 t
                             ]
                         }, t, true, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 123,
+                            lineNumber: 110,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 121,
+                    lineNumber: 108,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 120,
+                lineNumber: 107,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Section"], {
@@ -353,39 +305,56 @@ function HomePage() {
                                     children: "Who we are"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 138,
+                                    lineNumber: 127,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                    children: "One partner across the whole chain — not four vendors and a spreadsheet"
+                                    className: "display display-rule",
+                                    children: "Moving business forward"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 139,
+                                    lineNumber: 128,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "text-[1.1rem]",
+                                    className: "font-head mt-6 mb-4 text-[1.1rem] font-bold text-orange",
+                                    children: "Moving goods. Connecting possibilities."
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/page.tsx",
+                                    lineNumber: 129,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    className: "text-[1.08rem]",
                                     children: [
+                                        "Every shipment carries more than cargo. It carries commitments, opportunities and the momentum of a business. At ",
                                         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name,
-                                        " is a logistics and supply chain company built on a simple observation: most supply chains do not fail at any single step. They fail in the gaps between steps, where no one is accountable."
+                                        ", we bring movement, storage and logistics coordination together to help businesses move ahead."
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 140,
+                                    lineNumber: 132,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    children: "So we took responsibility for the whole flow — sourcing the material, moving it, storing it, distributing it and handling what comes back. One coordinator, one reporting format, one invoice. When something goes wrong, there is no one else for us to point at."
+                                    children: "We were built on a simple observation: most supply chains do not fail at any single step. They fail in the gaps between steps, where no one is accountable."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 145,
+                                    lineNumber: 137,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    children: "We work with businesses across BFSI, pharmaceuticals, FMCG, alcobev, oil and gas, e-commerce, automotive and agriculture — from Jaipur to every major corridor in the country."
+                                    children: "So we took responsibility for the whole flow: sourcing the material, moving it, storing it, distributing it and handling what comes back. One coordinator, one reporting format, one invoice. When something goes wrong, there is no one else for us to point at."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 151,
+                                    lineNumber: 141,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    children: "We work with businesses across BFSI, pharmaceuticals, FMCG, alcobev, oil and gas, e-commerce, automotive, manufacturing, electronics and agriculture, from Jaipur to every major corridor in the country."
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/page.tsx",
+                                    lineNumber: 147,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -402,13 +371,13 @@ function HomePage() {
                                                     name: "arrowRight"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
-                                                    lineNumber: 158,
+                                                    lineNumber: 154,
                                                     columnNumber: 35
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 157,
+                                            lineNumber: 153,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -417,42 +386,42 @@ function HomePage() {
                                             children: "Talk to our team"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/page.tsx",
-                                            lineNumber: 160,
+                                            lineNumber: 156,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 156,
+                                    lineNumber: 152,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 137,
+                            lineNumber: 126,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Visual"], {
                             kind: "network",
                             note: "Pan-India network",
                             badge: [
-                                "10+",
+                                "11+",
                                 "Services under one roof"
                             ]
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 165,
+                            lineNumber: 161,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 136,
+                    lineNumber: 125,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 135,
+                lineNumber: 124,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Section"], {
@@ -460,12 +429,13 @@ function HomePage() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["SectionHead"], {
                         center: true,
-                        eyebrow: "Our services",
-                        title: "Ten logistics services, run as one supply chain",
-                        text: "Take one service or the whole chain. Either way you get the same coordinator, the same reporting and the same accountability."
+                        eyebrow: "What we bring together",
+                        tone: "orange",
+                        title: "Logistics is more than getting from A to B",
+                        text: "It is about what happens before the journey begins, what happens along the way and what becomes possible when everything comes together. Annantha is built around a more connected approach to cargo and warehousing, bringing together the essential elements of logistics to support the way businesses operate, distribute and grow."
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 171,
+                        lineNumber: 167,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -475,18 +445,18 @@ function HomePage() {
                                 delay: n % 3 * 70
                             }, s.slug, false, {
                                 fileName: "[project]/src/app/page.tsx",
-                                lineNumber: 179,
+                                lineNumber: 176,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 177,
+                        lineNumber: 174,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 170,
+                lineNumber: 166,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Section"], {
@@ -504,22 +474,23 @@ function HomePage() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 188,
+                                    lineNumber: 185,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                    className: "text-white",
-                                    children: "Built around how your business actually runs"
+                                    className: "display display-rule text-white",
+                                    children: "Beyond moving goods"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 189,
+                                    lineNumber: 186,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    children: "Logistics proposals tend to describe capability. What matters is what happens on a bad Tuesday — when a vehicle fails, a port holds a container or a customer moves a delivery window. These are the commitments we hold ourselves to."
+                                    className: "mt-6",
+                                    children: "Logistics proposals tend to describe capability. What matters is what happens on a bad Tuesday, when a vehicle fails, a port holds a container or a customer moves a delivery window. These are the commitments we hold ourselves to."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 190,
+                                    lineNumber: 187,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FeatureList"], {
@@ -527,13 +498,13 @@ function HomePage() {
                                     onNavy: true
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 195,
+                                    lineNumber: 192,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 187,
+                            lineNumber: 184,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Visual"], {
@@ -545,30 +516,51 @@ function HomePage() {
                             ]
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 197,
+                            lineNumber: 194,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 186,
+                    lineNumber: 183,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 185,
+                lineNumber: 182,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Section"], {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["SectionHead"], {
                         center: true,
-                        eyebrow: "Industries",
-                        title: "Sectors we know well enough to anticipate",
-                        text: "Every industry breaks in its own way. We plan for the specific failure modes of yours rather than applying a generic playbook."
+                        eyebrow: "The bigger picture",
+                        tone: "orange",
+                        title: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Fragment"], {
+                            children: [
+                                "Different industries.",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
+                                    fileName: "[project]/src/app/page.tsx",
+                                    lineNumber: 207,
+                                    columnNumber: 15
+                                }, this),
+                                "Different demands.",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
+                                    fileName: "[project]/src/app/page.tsx",
+                                    lineNumber: 209,
+                                    columnNumber: 15
+                                }, this),
+                                "One connected approach."
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/app/page.tsx",
+                            lineNumber: 205,
+                            columnNumber: 13
+                        }, this),
+                        text: "No two supply chains work alike. Every industry has its own pace, priorities and logistical complexities, so we plan for the specific failure modes of yours rather than applying a generic playbook."
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 203,
+                        lineNumber: 200,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -578,42 +570,43 @@ function HomePage() {
                                 delay: n % 4 * 70
                             }, i.slug, false, {
                                 fileName: "[project]/src/app/page.tsx",
-                                lineNumber: 211,
+                                lineNumber: 217,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 209,
+                        lineNumber: 215,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 202,
+                lineNumber: 199,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Section"], {
-                tone: "ivory",
+                tone: "tint",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["SectionHead"], {
                         eyebrow: "How we work",
-                        title: "A four-step engagement, with nothing hidden in the middle"
+                        title: "Plan, connect, move, deliver",
+                        text: "A more considered approach to every link in the supply chain, with nothing hidden in the middle."
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 218,
+                        lineNumber: 224,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Steps"], {
                         items: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["process"]
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 222,
+                        lineNumber: 229,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 217,
+                lineNumber: 223,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Section"], {
@@ -622,10 +615,10 @@ function HomePage() {
                         center: true,
                         eyebrow: "Insights",
                         title: "Notes from the operation",
-                        text: "Practical writing on supply chain efficiency, warehousing discipline and cold chain integrity — no filler."
+                        text: "Practical writing on supply chain efficiency, warehousing discipline and cold chain integrity. No filler."
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 227,
+                        lineNumber: 234,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -635,12 +628,12 @@ function HomePage() {
                                 delay: n % 3 * 70
                             }, p.slug, false, {
                                 fileName: "[project]/src/app/page.tsx",
-                                lineNumber: 235,
+                                lineNumber: 242,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 233,
+                        lineNumber: 240,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Reveal$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -654,35 +647,35 @@ function HomePage() {
                                     name: "arrowRight"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
-                                    lineNumber: 240,
+                                    lineNumber: 247,
                                     columnNumber: 31
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 239,
+                            lineNumber: 246,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 238,
+                        lineNumber: 245,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 226,
+                lineNumber: 233,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["CtaBand"], {}, void 0, false, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 245,
+                lineNumber: 252,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/page.tsx",
-        lineNumber: 21,
+        lineNumber: 22,
         columnNumber: 5
     }, this);
 }
@@ -723,7 +716,7 @@ const posts = [
         dateLabel: "18 November 2026",
         read: "8 min read",
         icon: "chain",
-        excerpt: "Most supply chains do not fail at any single step. They fail in the gaps between steps \u2014 and that is exactly what an end-to-end model removes.",
+        excerpt: "Most supply chains do not fail at any single step. They fail in the gaps between steps, and that is exactly what an end-to-end model removes.",
         toc: [
             [
                 "the-real-cost",
@@ -739,14 +732,14 @@ const posts = [
             ],
             [
                 "when-it-makes-sense",
-                "When it makes sense \u2014 and when it does not"
+                "When it makes sense, and when it does not"
             ],
             [
                 "how-to-evaluate",
                 "How to evaluate a partner"
             ]
         ],
-        body: `<p>Ask most companies where their supply chain is inefficient and they will point at a line item: freight is too expensive, the warehouse is too slow, a vendor is unreliable. Those are usually symptoms. The underlying cost is rarely inside any single function — it accumulates in the handoffs between them.</p>
+        body: `<p>Ask most companies where their supply chain is inefficient and they will point at a line item: freight is too expensive, the warehouse is too slow, a vendor is unreliable. Those are usually symptoms. The underlying cost is rarely inside any single function. It accumulates in the handoffs between them.</p>
 
 <p>A purchase is placed by one team, freighted by a second, stored by a third and distributed by a fourth. Each is competent. None of them owns the outcome. That is the problem an end-to-end logistics model is designed to solve.</p>
 
@@ -758,7 +751,7 @@ const posts = [
 
 <p><strong>Nobody owns the exception.</strong> A damaged consignment sits between the transporter who says it was loaded correctly and the warehouse that says it arrived that way. With no single accountable party, the claim is argued rather than settled, and the cost is quietly absorbed.</p>
 
-<p><strong>Each handoff adds buffer.</strong> Every provider protects their own SLA by padding their estimate. Four providers, each adding a day of safety margin, produce a lead time four days longer than the work actually requires — and that lead time is funded by inventory sitting in your warehouse.</p>
+<p><strong>Each handoff adds buffer.</strong> Every provider protects their own SLA by padding their estimate. Four providers, each adding a day of safety margin, produce a lead time four days longer than the work actually requires, and that lead time is funded by inventory sitting in your warehouse.</p>
 
 <p><strong>Decisions are made without their consequences.</strong> Procurement wins a better unit price from a distant supplier. The saving is real, and so is the additional freight, the longer lead time and the extra stock cover needed to absorb it. Because those costs land in a different budget, the decision looks successful on the only report anyone reads.</p>
 
@@ -766,18 +759,18 @@ const posts = [
 
 <h2 id="what-end-to-end-means">What “end-to-end” actually means</h2>
 
-<p>The phrase gets used loosely, so it is worth being precise. An end-to-end logistics partner takes operational responsibility for the continuous chain from sourcing to final delivery — and for the reverse flow when goods come back. In practice that covers:</p>
+<p>The phrase gets used loosely, so it is worth being precise. An end-to-end logistics partner takes operational responsibility for the continuous chain from sourcing to final delivery, and for the reverse flow when goods come back. In practice that covers:</p>
 
 <ul>
-<li><strong>Procurement</strong> — sourcing, negotiation and purchase execution</li>
-<li><strong>Inbound movement</strong> — freight forwarding, customs and transport from supplier to facility</li>
-<li><strong>Storage</strong> — warehousing, inventory control and value-added handling</li>
-<li><strong>Outbound distribution</strong> — transportation and last-mile delivery to the customer</li>
-<li><strong>Reverse logistics</strong> — returns, repairs, recalls and disposal</li>
-<li><strong>Vendor management</strong> — oversight of the partners doing the work</li>
+<li><strong>Procurement</strong>: sourcing, negotiation and purchase execution</li>
+<li><strong>Inbound movement</strong>: freight forwarding, customs and transport from supplier to facility</li>
+<li><strong>Storage</strong>: warehousing, inventory control and value-added handling</li>
+<li><strong>Outbound distribution</strong>: transportation and last-mile delivery to the customer</li>
+<li><strong>Reverse logistics</strong>: returns, repairs, recalls and disposal</li>
+<li><strong>Vendor management</strong>: oversight of the partners doing the work</li>
 </ul>
 
-<p>The distinction that matters is not the length of the service list. It is whether one party is accountable for the outcome across all of it. A company that sells you six services but runs them as six separate contracts with six separate contacts has not given you an end-to-end supply chain — it has given you the same fragmentation with a single logo on it.</p>
+<p>The distinction that matters is not the length of the service list. It is whether one party is accountable for the outcome across all of it. A company that sells you six services but runs them as six separate contracts with six separate contacts has not given you an end-to-end supply chain. It has given you the same fragmentation with a single logo on it.</p>
 
 <h2 id="six-ways">Six ways it improves efficiency</h2>
 
@@ -785,7 +778,7 @@ const posts = [
 <p>When the same operator controls inbound freight and the warehouse receiving it, a delayed container automatically re-plans the labour roster and the onward vehicle. No phone call is needed because there is no organisational boundary for the information to cross. This is the single largest source of recovered time in most consolidations.</p>
 
 <h3>2. Decisions carry their full cost</h3>
-<p>Under one accountable partner, a sourcing decision is evaluated on landed cost — unit price plus freight, duties, handling, lead time and the working capital tied up in the resulting inventory. Choices that look attractive on unit price and poor on landed cost get caught before the purchase order, not after.</p>
+<p>Under one accountable partner, a sourcing decision is evaluated on landed cost: unit price plus freight, duties, handling, lead time and the working capital tied up in the resulting inventory. Choices that look attractive on unit price and poor on landed cost get caught before the purchase order, not after.</p>
 
 <h3>3. Consolidation becomes possible</h3>
 <p>Shipments from several suppliers can be combined into a single movement; distribution to multiple customers can share a vehicle; storage can be positioned once rather than duplicated. None of this is available when each leg is contracted separately, because no single provider can see enough of the flow to find the overlap.</p>
@@ -797,13 +790,13 @@ const posts = [
 <p>One accountable party means a damage, shortage or delay has an owner from the moment it is reported. Claims are settled against a single evidence trail rather than negotiated between providers with competing interests.</p>
 
 <h3>6. Performance becomes measurable end to end</h3>
-<p>Fragmented chains produce fragmented data — four providers, four report formats, no comparable view. A single operator can report on cost per unit delivered, on-time performance and total lead time across the whole chain, which is the only level at which real improvement decisions can be made.</p>
+<p>Fragmented chains produce fragmented data: four providers, four report formats, no comparable view. A single operator can report on cost per unit delivered, on-time performance and total lead time across the whole chain, which is the only level at which real improvement decisions can be made.</p>
 
-<h2 id="when-it-makes-sense">When it makes sense — and when it does not</h2>
+<h2 id="when-it-makes-sense">When it makes sense, and when it does not</h2>
 
 <p>End-to-end is not automatically the right answer, and it is worth being honest about that.</p>
 
-<p>It tends to pay off when your flow crosses several functions, when coordination overhead is consuming real management time, when you are growing into new geographies, or when your product carries handling requirements — temperature, regulatory, high value — that make a broken chain expensive.</p>
+<p>It tends to pay off when your flow crosses several functions, when coordination overhead is consuming real management time, when you are growing into new geographies, or when your product carries handling requirements (temperature, regulatory, high value) that make a broken chain expensive.</p>
 
 <p>It is less compelling when your logistics genuinely is one simple leg, when you have deep in-house capability already performing well, or when a single specialist provider already handles your only meaningful complexity. Consolidating for its own sake adds nothing.</p>
 
@@ -822,7 +815,7 @@ const posts = [
 <li><strong>What does exit look like?</strong> A provider confident in their service will have a clean answer.</li>
 </ul>
 
-<p>The efficiency gain from an end-to-end model is not magic, and it is not primarily a rate negotiation. It comes from removing the structural gaps where time, information and accountability currently fall through — and from putting one party in a position to see the whole flow and act on it.</p>`
+<p>The efficiency gain from an end-to-end model is not magic, and it is not primarily a rate negotiation. It comes from removing the structural gaps where time, information and accountability currently fall through, and from putting one party in a position to see the whole flow and act on it.</p>`
     },
     {
         slug: "the-role-of-warehousing-in-efficient-inventory-management",
@@ -851,7 +844,7 @@ const posts = [
                 "Where you store matters as much as how"
             ]
         ],
-        body: `<p>Inventory is usually the largest current asset on a growing company's balance sheet, and the warehouse is where that asset is either controlled or lost. Yet warehousing is still routinely treated as a line item to minimise — a cost per square foot to be negotiated down, rather than an operation whose quality determines whether every downstream decision is made on real data.</p>
+        body: `<p>Inventory is usually the largest current asset on a growing company's balance sheet, and the warehouse is where that asset is either controlled or lost. Yet warehousing is still routinely treated as a line item to minimise, a cost per square foot to be negotiated down, rather than an operation whose quality determines whether every downstream decision is made on real data.</p>
 
 <h2 id="more-than-storage">A warehouse is a control point, not a cupboard</h2>
 
@@ -873,7 +866,7 @@ const posts = [
 <p>Count against the purchase order, inspect condition, and record damages or shortages with photographs at the moment of receipt. This is the only point at which a claim against a supplier or transporter is realistically winnable.</p>
 
 <h3>2. Bin by location, and keep the map honest</h3>
-<p>Every item has a defined location, and the location is recorded. Without this, picking depends on an individual's memory — which works until that person is on leave, and then produces a day of searching.</p>
+<p>Every item has a defined location, and the location is recorded. Without this, picking depends on an individual's memory, which works until that person is on leave, and then produces a day of searching.</p>
 
 <h3>3. Cycle count continuously</h3>
 <p>Counting a slice of stock regularly beats an annual full stock-take comprehensively. Discrepancies surface within days, while the cause can still be reconstructed and fixed. An annual count tells you the gap exists, long after anyone can explain it.</p>
@@ -900,7 +893,7 @@ const posts = [
         dateLabel: "09 October 2026",
         read: "6 min read",
         icon: "snowflake",
-        excerpt: "In cold chain, the product either stayed in range or it did not \u2014 and if you cannot prove which, everyone involved has to assume the worst.",
+        excerpt: "In cold chain, the product either stayed in range or it did not, and if you cannot prove which, everyone involved has to assume the worst.",
         toc: [
             [
                 "what-breaks",
@@ -919,7 +912,7 @@ const posts = [
                 "What a reliable cold chain requires"
             ]
         ],
-        body: `<p>A temperature-controlled supply chain has an unusual property: a failure can be completely invisible. A consignment that spent four hours at the wrong temperature looks identical to one that did not. The packaging is intact, the quantity is right, the delivery was on time — and the product may be worthless.</p>
+        body: `<p>A temperature-controlled supply chain has an unusual property: a failure can be completely invisible. A consignment that spent four hours at the wrong temperature looks identical to one that did not. The packaging is intact, the quantity is right, the delivery was on time, and the product may be worthless.</p>
 
 <p>That is why cold chain logistics is defined by evidence as much as by refrigeration. Keeping product cold is the operational requirement. Proving it stayed cold is the commercial and regulatory one.</p>
 
@@ -931,7 +924,7 @@ const posts = [
 <li><strong>Loading into a warm vehicle.</strong> A reefer that has not been pre-cooled before loading undoes the chain in the first twenty minutes, before the unit can pull the temperature back down.</li>
 <li><strong>Extended dock time.</strong> Doors open on a loading bay in Indian summer conditions will move internal temperature faster than most teams expect.</li>
 <li><strong>Handover points.</strong> Transfers between vehicles, or into a facility that is not ready to receive, routinely leave product standing on a dock.</li>
-<li><strong>The last mile.</strong> The final delivery is often the least controlled leg — smaller vehicles, more stops, more door openings.</li>
+<li><strong>The last mile.</strong> The final delivery is often the least controlled leg: smaller vehicles, more stops, more door openings.</li>
 <li><strong>Power at destination.</strong> A correctly delivered consignment into a facility whose cold room failed overnight is still a loss.</li>
 </ul>
 
@@ -941,11 +934,11 @@ const posts = [
 
 <p>This is why documentation sits at the centre of pharmaceutical cold chain. A per-consignment temperature record is not administrative overhead; it is the evidence that allows a quality team to release the product rather than destroy it. A generic certificate stating that the vehicle was refrigerated proves nothing about a specific shipment.</p>
 
-<p>Batch-level traceability matters for the same reason. When something does go wrong, the question is immediately “which units, and where are they now” — and a chain that cannot answer that quickly turns a contained problem into a broad recall.</p>
+<p>Batch-level traceability matters for the same reason. When something does go wrong, the question is immediately “which units, and where are they now”, and a chain that cannot answer that quickly turns a contained problem into a broad recall.</p>
 
 <h2 id="food">Food: shelf life as the currency</h2>
 
-<p>For perishable food, the consequence is usually economic rather than clinical, but it compounds in a way that is easy to underestimate. Every hour above the correct temperature consumes shelf life permanently. Product can arrive looking acceptable and still fail at the retailer three days earlier than it should have — producing a rejection, a credit note and a damaged relationship.</p>
+<p>For perishable food, the consequence is usually economic rather than clinical, but it compounds in a way that is easy to underestimate. Every hour above the correct temperature consumes shelf life permanently. Product can arrive looking acceptable and still fail at the retailer three days earlier than it should have, producing a rejection, a credit note and a damaged relationship.</p>
 
 <p>India loses a significant share of its agricultural output to post-harvest spoilage, and most of that loss happens in the gap between the field and the first point of cold storage. For processors and exporters, the cold chain is not a cost of doing business; it is the difference between a sellable product and a write-off.</p>
 
@@ -965,7 +958,7 @@ const posts = [
 <li><strong>Trained crews.</strong> The people physically handling the product understand why the protocol exists, which is what makes it survive a bad day.</li>
 </ul>
 
-<p>Cold chain is one of the few areas of logistics where cutting cost at the wrong point does not produce a slightly worse service — it produces a total loss on the consignment. The economics favour doing it properly.</p>`
+<p>Cold chain is one of the few areas of logistics where cutting cost at the wrong point does not produce a slightly worse service. It produces a total loss on the consignment. The economics favour doing it properly.</p>`
     },
     {
         slug: "choosing-the-right-courier-service-for-your-business",
@@ -1014,7 +1007,7 @@ const posts = [
 <p>A named coordinator who can actually resolve an exception is worth more than a ticketing system with a four-hour first response.</p>
 
 <h3>4. How are undelivered consignments handled?</h3>
-<p>There should be a defined re-attempt sequence and a return flow with visibility — not consignments accumulating at a branch until someone asks.</p>
+<p>There should be a defined re-attempt sequence and a return flow with visibility, not consignments accumulating at a branch until someone asks.</p>
 
 <h3>5. If we use COD, what is the remittance cycle and reconciliation format?</h3>
 <p>Collection is straightforward; reconciliation is where the pain is. Ask for a sample statement and check whether your finance team can actually match it to orders.</p>
@@ -1028,7 +1021,7 @@ const posts = [
 <h2 id="red-flags">Red flags in a proposal</h2>
 
 <ul>
-<li>A rate that is substantially below the market with no structural explanation — it usually reverses through surcharges or service quality.</li>
+<li>A rate that is substantially below the market with no structural explanation. It usually reverses through surcharges or service quality.</li>
 <li>No written service levels, only verbal assurances.</li>
 <li>Reluctance to disclose which parts of the network are sub-contracted.</li>
 <li>No sample reporting or reconciliation format available before signing.</li>
@@ -1037,7 +1030,7 @@ const posts = [
 
 <h2 id="structure">Structuring the relationship</h2>
 
-<p>For businesses shipping with any regularity, an account-based arrangement beats paying counter rates per consignment. It produces agreed rates, consolidated monthly billing, a scheduled daily pickup and a reconciliation report — and it gives both sides a reason to care about the relationship over the long term.</p>
+<p>For businesses shipping with any regularity, an account-based arrangement beats paying counter rates per consignment. It produces agreed rates, consolidated monthly billing, a scheduled daily pickup and a reconciliation report, and it gives both sides a reason to care about the relationship over the long term.</p>
 
 <p>It is also worth being realistic about concentration. A single provider gives you leverage and simplicity; a second provider on a smaller share of volume gives you a benchmark and an alternative when the first has a bad quarter. For most companies past a certain volume, the second option is cheap insurance.</p>
 

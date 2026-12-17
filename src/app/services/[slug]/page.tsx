@@ -109,7 +109,7 @@ export default async function ServicePage({ params }: Params) {
         </div>
       </Section>
 
-      <Faq faqs={service.faqs} heading={`${service.title} — your questions answered`} />
+      <Faq faqs={service.faqs} heading={`${service.title}: your questions answered`} />
 
       <Section>
         <SectionHead center eyebrow="Related" title="Services that pair with this one" />

@@ -2,6 +2,7 @@ export type IconName =
   | "plane" | "warehouse" | "truck" | "snowflake" | "package" | "refresh"
   | "cart" | "users" | "droplet" | "atm" | "bank" | "pill" | "bottle"
   | "box" | "flame" | "gear" | "leaf" | "chain" | "phone" | "mail"
+  | "factory" | "chip" | "crane"
   | "pin" | "clock" | "check" | "arrowRight" | "arrowUp" | "chevronDown"
   | "shield" | "globe" | "target" | "layers" | "route" | "headset"
   | "award" | "search" | "briefcase" | "whatsapp" | "linkedin"
@@ -44,6 +45,6 @@ export interface Post {
   icon: IconName;
   excerpt: string;
   toc: [string, string][];
-  /** Trusted, hand-authored HTML — rendered with dangerouslySetInnerHTML. */
+  /** Trusted, hand-authored HTML, rendered with dangerouslySetInnerHTML. */
   body: string;
 }

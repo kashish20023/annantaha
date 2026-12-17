@@ -28,9 +28,18 @@ export default function Footer() {
           <div>
             <Logo light />
             <p className="my-5 max-w-[38ch]">
-              End-to-end logistics and supply chain solutions — procurement, freight,
+              End-to-end logistics and supply chain solutions: procurement, freight,
               warehousing, distribution and returns, delivered by one accountable partner.
+              A more considered approach to every link in the supply chain.
             </p>
+            <a
+              href={site.brochure}
+              download
+              className="font-head mb-5 inline-flex items-center gap-2.5 border-l-2 border-orange bg-white/6 px-4.5 py-2.5 text-[0.78rem] font-bold tracking-[0.08em] text-[#C9CEE2] uppercase transition-colors hover:bg-orange hover:text-white"
+            >
+              <Icon name="package" className="h-4 w-4" />
+              Download company profile
+            </a>
             <div className="flex gap-2.5">
               {socials.map((s) => (
                 <a
@@ -39,7 +48,7 @@ export default function Footer() {
                   aria-label={s.label}
                   rel="noopener noreferrer"
                   target="_blank"
-                  className="grid h-9.5 w-9.5 place-items-center rounded-[10px] border border-white/10 bg-white/5 text-[#C9CEE2] transition-colors hover:border-orange hover:bg-orange hover:text-white"
+                  className="grid h-9.5 w-9.5 place-items-center border border-white/10 bg-white/5 text-[#C9CEE2] transition-colors hover:border-orange hover:bg-orange hover:text-white"
                 >
                   <Icon name={s.icon} className="h-4 w-4" />
                 </a>

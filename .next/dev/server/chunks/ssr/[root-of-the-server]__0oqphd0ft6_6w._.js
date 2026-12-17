@@ -71,10 +71,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$schema$2e$tsx_
 const metadata = {
     metadataBase: new URL(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].baseUrl),
     title: {
-        default: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name} — End-to-End Logistics & Supply Chain Solutions in India`,
+        default: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name} | End-to-End Logistics & Supply Chain Solutions in India`,
         template: `%s | ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name}`
     },
-    description: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name} delivers end-to-end logistics and supply chain solutions — freight ` + `forwarding, warehousing, transportation, cold chain, courier, reverse logistics, ` + `procurement and vendor management. Excellence in every delivery.`,
+    description: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name} delivers end-to-end logistics and supply chain solutions: freight ` + `forwarding, warehousing, transportation, cold chain, specialised cargo handling, ` + `courier, reverse logistics, procurement and vendor management. ` + `Excellence in every delivery.`,
     openGraph: {
         type: "website",
         siteName: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name,
@@ -104,17 +104,17 @@ function RootLayout({ children }) {
                     }
                 }, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 52,
+                    lineNumber: 53,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$TopBar$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 56,
+                    lineNumber: 57,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Header$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 57,
+                    lineNumber: 58,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -122,28 +122,28 @@ function RootLayout({ children }) {
                     children: children
                 }, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 58,
+                    lineNumber: 59,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Footer$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 59,
+                    lineNumber: 60,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$FloatingActions$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 60,
+                    lineNumber: 61,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/layout.tsx",
-            lineNumber: 51,
+            lineNumber: 52,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/layout.tsx",
-        lineNumber: 50,
+        lineNumber: 51,
         columnNumber: 5
     }, this);
 }
@@ -239,10 +239,30 @@ function Footer() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "my-5 max-w-[38ch]",
-                                    children: "End-to-end logistics and supply chain solutions — procurement, freight, warehousing, distribution and returns, delivered by one accountable partner."
+                                    children: "End-to-end logistics and supply chain solutions: procurement, freight, warehousing, distribution and returns, delivered by one accountable partner. A more considered approach to every link in the supply chain."
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
                                     lineNumber: 30,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                    href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].brochure,
+                                    download: true,
+                                    className: "font-head mb-5 inline-flex items-center gap-2.5 border-l-2 border-orange bg-white/6 px-4.5 py-2.5 text-[0.78rem] font-bold tracking-[0.08em] text-[#C9CEE2] uppercase transition-colors hover:bg-orange hover:text-white",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
+                                            name: "package",
+                                            className: "h-4 w-4"
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/Footer.tsx",
+                                            lineNumber: 40,
+                                            columnNumber: 15
+                                        }, this),
+                                        "Download company profile"
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/components/Footer.tsx",
+                                    lineNumber: 35,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -252,23 +272,23 @@ function Footer() {
                                             "aria-label": s.label,
                                             rel: "noopener noreferrer",
                                             target: "_blank",
-                                            className: "grid h-9.5 w-9.5 place-items-center rounded-[10px] border border-white/10 bg-white/5 text-[#C9CEE2] transition-colors hover:border-orange hover:bg-orange hover:text-white",
+                                            className: "grid h-9.5 w-9.5 place-items-center border border-white/10 bg-white/5 text-[#C9CEE2] transition-colors hover:border-orange hover:bg-orange hover:text-white",
                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Icon$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                                 name: s.icon,
                                                 className: "h-4 w-4"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Footer.tsx",
-                                                lineNumber: 44,
+                                                lineNumber: 53,
                                                 columnNumber: 19
                                             }, this)
                                         }, s.label, false, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 36,
+                                            lineNumber: 45,
                                             columnNumber: 17
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 34,
+                                    lineNumber: 43,
                                     columnNumber: 13
                                 }, this)
                             ]
@@ -283,7 +303,7 @@ function Footer() {
                                     children: "Services"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 51,
+                                    lineNumber: 60,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -296,12 +316,12 @@ function Footer() {
                                                     children: s.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 55,
+                                                    lineNumber: 64,
                                                     columnNumber: 19
                                                 }, this)
                                             }, s.slug, false, {
                                                 fileName: "[project]/src/components/Footer.tsx",
-                                                lineNumber: 54,
+                                                lineNumber: 63,
                                                 columnNumber: 17
                                             }, this)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -311,24 +331,24 @@ function Footer() {
                                                 children: "All services →"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Footer.tsx",
-                                                lineNumber: 61,
+                                                lineNumber: 70,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 60,
+                                            lineNumber: 69,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 52,
+                                    lineNumber: 61,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/Footer.tsx",
-                            lineNumber: 50,
+                            lineNumber: 59,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -337,7 +357,7 @@ function Footer() {
                                     children: "Industries"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 69,
+                                    lineNumber: 78,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -350,12 +370,12 @@ function Footer() {
                                                     children: i.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 73,
+                                                    lineNumber: 82,
                                                     columnNumber: 19
                                                 }, this)
                                             }, i.slug, false, {
                                                 fileName: "[project]/src/components/Footer.tsx",
-                                                lineNumber: 72,
+                                                lineNumber: 81,
                                                 columnNumber: 17
                                             }, this)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -365,24 +385,24 @@ function Footer() {
                                                 children: "All industries →"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Footer.tsx",
-                                                lineNumber: 79,
+                                                lineNumber: 88,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 78,
+                                            lineNumber: 87,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 70,
+                                    lineNumber: 79,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/Footer.tsx",
-                            lineNumber: 68,
+                            lineNumber: 77,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -391,7 +411,7 @@ function Footer() {
                                     children: "Reach us"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 87,
+                                    lineNumber: 96,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -405,7 +425,7 @@ function Footer() {
                                                     className: "mt-1 h-4 w-4 shrink-0 text-orange"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 90,
+                                                    lineNumber: 99,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -413,20 +433,20 @@ function Footer() {
                                                         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].addressLine,
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/Footer.tsx",
-                                                            lineNumber: 93,
+                                                            lineNumber: 102,
                                                             columnNumber: 19
                                                         }, this),
                                                         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].addressCity
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 91,
+                                                    lineNumber: 100,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 89,
+                                            lineNumber: 98,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -437,7 +457,7 @@ function Footer() {
                                                     className: "mt-1 h-4 w-4 shrink-0 text-orange"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 98,
+                                                    lineNumber: 107,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -446,13 +466,13 @@ function Footer() {
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].phone
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 99,
+                                                    lineNumber: 108,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 97,
+                                            lineNumber: 106,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -463,7 +483,7 @@ function Footer() {
                                                     className: "mt-1 h-4 w-4 shrink-0 text-orange"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 104,
+                                                    lineNumber: 113,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -472,13 +492,13 @@ function Footer() {
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].email
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 105,
+                                                    lineNumber: 114,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 103,
+                                            lineNumber: 112,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -489,32 +509,32 @@ function Footer() {
                                                     className: "mt-1 h-4 w-4 shrink-0 text-orange"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 110,
+                                                    lineNumber: 119,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].hours
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/Footer.tsx",
-                                                    lineNumber: 111,
+                                                    lineNumber: 120,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/Footer.tsx",
-                                            lineNumber: 109,
+                                            lineNumber: 118,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 88,
+                                    lineNumber: 97,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/Footer.tsx",
-                            lineNumber: 86,
+                            lineNumber: 95,
                             columnNumber: 11
                         }, this)
                     ]
@@ -536,7 +556,7 @@ function Footer() {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/Footer.tsx",
-                            lineNumber: 118,
+                            lineNumber: 127,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -548,7 +568,7 @@ function Footer() {
                                     children: "About"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 122,
+                                    lineNumber: 131,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -557,7 +577,7 @@ function Footer() {
                                     children: "Contact"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 123,
+                                    lineNumber: 132,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -566,7 +586,7 @@ function Footer() {
                                     children: "Track"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 124,
+                                    lineNumber: 133,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -575,19 +595,19 @@ function Footer() {
                                     children: "Careers"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Footer.tsx",
-                                    lineNumber: 125,
+                                    lineNumber: 134,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/Footer.tsx",
-                            lineNumber: 121,
+                            lineNumber: 130,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Footer.tsx",
-                    lineNumber: 117,
+                    lineNumber: 126,
                     columnNumber: 9
                 }, this)
             ]
@@ -669,6 +689,9 @@ const paths = {
     whatsapp: "<path d=\"M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a14.6 14.6 0 0 1-6.3-5.6c-.5-.8-.8-1.7-.8-2.6 0-1 .5-1.5.7-1.7a.8.8 0 0 1 .6-.3h.4c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6a9.5 9.5 0 0 0 4 3.5c.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.3.4.5a2 2 0 0 1-.1.8Z\" fill=\"currentColor\" stroke=\"none\"/>",
     linkedin: "<path d=\"M4.5 9h3v11h-3Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"6\" cy=\"5.5\" r=\"1.9\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.5 9h2.9v1.5a3.2 3.2 0 0 1 2.9-1.6c2.5 0 4.2 1.6 4.2 4.7V20h-3v-5.7c0-1.5-.6-2.4-1.9-2.4s-2.1.9-2.1 2.4V20h-3Z\" fill=\"currentColor\" stroke=\"none\"/>",
     facebook: "<path d=\"M14.5 8.5V6.9c0-.8.3-1.2 1.2-1.2h1.6V2.6h-2.7c-3 0-4.1 1.8-4.1 4.1v1.8H8.2v3.2h2.3V21h4v-9.3h2.6l.4-3.2Z\" fill=\"currentColor\" stroke=\"none\"/>",
+    factory: "<path d=\"M3 21V10.5l6 3.5V10.5l6 3.5V4.5h5V21\"/><path d=\"M2 21h20\"/><path d=\"M6 17.5h2\"/><path d=\"M11 17.5h2\"/><path d=\"M16.5 17.5h2\"/>",
+    chip: "<rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"1.6\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\"0.6\"/><path d=\"M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4\"/>",
+    crane: "<path d=\"M5 21V9\"/><path d=\"M19 21V9\"/><path d=\"M3 9h18\"/><path d=\"M5 12.5h2.5\"/><path d=\"M16.5 12.5H19\"/><path d=\"M12 9v3\"/><rect x=\"8.5\" y=\"12\" width=\"7\" height=\"4.5\" rx=\"0.6\"/><path d=\"M2 21h20\"/>",
     instagram: "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.4\" cy=\"6.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/>"
 };
 function Icon({ name, className = "h-5 w-5" }) {
@@ -686,7 +709,7 @@ function Icon({ name, className = "h-5 w-5" }) {
         }
     }, void 0, false, {
         fileName: "[project]/src/components/Icon.tsx",
-        lineNumber: 55,
+        lineNumber: 58,
         columnNumber: 5
     }, this);
 }
@@ -705,7 +728,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts
 ;
 ;
 ;
-function LogoMark({ className = "h-9 w-9", innerFill = "#1E223D" }) {
+function LogoMark({ className = "h-9 w-9", innerFill = "#0B0F34" }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
         viewBox: "0 0 100 100",
         className: className,
@@ -713,7 +736,7 @@ function LogoMark({ className = "h-9 w-9", innerFill = "#1E223D" }) {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                 d: "M50 4 L98 96 L74 96 L50 48 L26 96 L2 96 Z",
-                fill: "#F54F1B"
+                fill: "#E85308"
             }, void 0, false, {
                 fileName: "[project]/src/components/Logo.tsx",
                 lineNumber: 14,
@@ -738,10 +761,10 @@ function Logo({ light = false }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
         href: "/",
         className: "flex shrink-0 items-center gap-2.5",
-        "aria-label": `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name} — ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].tagline}`,
+        "aria-label": `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name}: ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].tagline}`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(LogoMark, {
-                innerFill: light ? "#F7F6E4" : "#1E223D"
+                innerFill: light ? "#FFFFFF" : "#0B0F34"
             }, void 0, false, {
                 fileName: "[project]/src/components/Logo.tsx",
                 lineNumber: 27,
@@ -751,7 +774,7 @@ function Logo({ light = false }) {
                 className: "flex flex-col leading-none",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: `font-head text-[1.42rem] font-bold tracking-tight ${light ? "text-white" : "text-navy"}`,
+                        className: `font-head text-[1.3rem] font-extrabold tracking-[0.1em] uppercase ${light ? "text-white" : "text-navy"}`,
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].name
                     }, void 0, false, {
                         fileName: "[project]/src/components/Logo.tsx",
@@ -759,7 +782,7 @@ function Logo({ light = false }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: `mt-1 font-head text-[0.53rem] font-semibold tracking-[0.145em] uppercase ${light ? "text-sand" : "text-muted"}`,
+                        className: `mt-1 font-head text-[0.53rem] font-semibold tracking-[0.145em] uppercase ${light ? "text-amber" : "text-muted"}`,
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].tagline
                     }, void 0, false, {
                         fileName: "[project]/src/components/Logo.tsx",
@@ -842,7 +865,7 @@ function TopBar() {
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                            className: "font-head text-[0.72rem] tracking-[0.1em] text-sand uppercase max-sm:hidden",
+                            className: "font-head text-[0.72rem] font-semibold tracking-[0.14em] text-amber uppercase max-sm:hidden",
                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].tagline
                         }, void 0, false, {
                             fileName: "[project]/src/components/TopBar.tsx",
@@ -905,7 +928,7 @@ const industries = [
         heroSub: "Movement of sensitive documents and high-value banking assets, with the custody trail that auditors and regulators expect.",
         intro: [
             "Banking logistics is judged on two things: did it arrive on time, and can you prove where it was at every point in between. Cheque books, KYC files, policy documents, cards and ATM hardware all carry custody and confidentiality obligations that ordinary freight does not.",
-            "Annantha supports banks, NBFCs, insurers and their service partners with secure movement, scheduled branch distribution and specialised ATM handling — documented to a standard that survives an audit."
+            "Annantha supports banks, NBFCs, insurers and their service partners with secure movement, scheduled branch distribution and specialised ATM handling, documented to a standard that survives an audit."
         ],
         challenges: [
             "Confidential documents moving between branches, vendors and customers",
@@ -988,7 +1011,7 @@ const industries = [
         fullTitle: "Alcoholic Beverages (Alcobev)",
         icon: "bottle",
         teaser: "Permit-compliant, excise-aware movement and storage of alcoholic beverages.",
-        heroSub: "Movement where the paperwork is as regulated as the product — handled by people who know the state-by-state rules.",
+        heroSub: "Movement where the paperwork is as regulated as the product, handled by people who know the state-by-state rules.",
         intro: [
             "Alcobev logistics fails on documentation far more often than on handling. Permits, excise formalities and state-specific rules change at every border, and a consignment held at a check post is both a cost and a compliance event.",
             "Annantha handles alcoholic beverage movement and storage with permit-aware planning, careful fragile-goods handling and the documentation discipline the category demands."
@@ -1031,14 +1054,14 @@ const industries = [
         fullTitle: "Fast-Moving Consumer Goods",
         icon: "box",
         teaser: "High-velocity distribution, warehousing and returns across the FMCG channel.",
-        heroSub: "Volume, velocity and tight delivery windows — handled across modern trade, general trade and e-commerce.",
+        heroSub: "Volume, velocity and tight delivery windows, handled across modern trade, general trade and e-commerce.",
         intro: [
             "FMCG supply chains are judged on availability. Stock sitting in the wrong warehouse is as damaging as stock that never arrived, and in a category running on thin margins, every avoidable handling cost matters.",
             "Annantha supports FMCG brands and distributors with multi-city warehousing, scheduled distribution across channels, and a returns flow that recovers value rather than absorbing it."
         ],
         challenges: [
             "High volume and high SKU count with short shelf life on some lines",
-            "Multiple channels — modern trade, general trade, e-commerce — with different requirements",
+            "Multiple channels (modern trade, general trade, e-commerce) with different requirements",
             "Appointment-based delivery into organised retail docks",
             "Promotional spikes and seasonal demand swings",
             "Near-expiry and damaged stock returning through the channel"
@@ -1077,7 +1100,7 @@ const industries = [
         heroSub: "Specialised handling for a sector where safety compliance, remote sites and project timelines all have to be met at once.",
         intro: [
             "Energy sector logistics mixes two very different problems: routine replenishment of packed products to a wide network, and one-off project cargo into sites with difficult access and unforgiving schedules.",
-            "Annantha supports both — lubricant and packed-product distribution, equipment and spares movement, and procurement for operations that cannot afford an open requirement."
+            "Annantha supports both: lubricant and packed-product distribution, equipment and spares movement, and procurement for operations that cannot afford an open requirement."
         ],
         challenges: [
             "Safety and dangerous-goods compliance across the movement",
@@ -1107,8 +1130,8 @@ const industries = [
         services: [
             "lubricant-logistics",
             "freight-forwarding",
-            "procurement",
-            "vendor-management"
+            "specialised-cargo-handling",
+            "procurement"
         ]
     },
     {
@@ -1120,7 +1143,7 @@ const industries = [
         heroSub: "Order-level accuracy at parcel volumes, with a returns flow that does not quietly erode the margin.",
         intro: [
             "Online retail inverts the traditional logistics problem: thousands of small shipments to individual addresses, each one visible to the customer, and a return rate that can reach double digits on some categories.",
-            "Annantha handles storage, pick-pack fulfilment, last-mile delivery and the full returns cycle — with reconciliation that lets you see what the channel is really costing."
+            "Annantha handles storage, pick-pack fulfilment, last-mile delivery and the full returns cycle, with reconciliation that lets you see what the channel is really costing."
         ],
         challenges: [
             "High order volume with order-level accuracy expectations",
@@ -1192,9 +1215,95 @@ const industries = [
         ],
         services: [
             "transportation-distribution",
-            "courier-express",
+            "specialised-cargo-handling",
             "procurement",
             "warehousing"
+        ]
+    },
+    {
+        slug: "manufacturing-industrial",
+        title: "Manufacturing & Industrial",
+        fullTitle: "Manufacturing & Industrial",
+        icon: "factory",
+        teaser: "Inbound raw material, plant-to-plant movement and finished-goods despatch on a production clock.",
+        heroSub: "Logistics measured against the line, not against a transit average: material in when the plan needs it, finished goods out before the yard fills.",
+        intro: [
+            "Manufacturing logistics is judged by a single number nobody writes on a rate card: whether the line kept running. An inbound consignment that lands a day late does not cost a day of freight, it costs a shift of capacity, and the recovery usually involves an air freight bill that dwarfs whatever the delay saved.",
+            "Annantha supports manufacturers on both sides of the plant: scheduled inbound from suppliers, inter-plant and job-work movement, and finished-goods despatch to distributors, dealers and institutional buyers. Where the movement is oversized or sensitive, it is planned as specialised cargo rather than squeezed into a standard load."
+        ],
+        challenges: [
+            "Inbound material tied to a production schedule with little float",
+            "Supplier bases spread across clusters, states and import routes",
+            "Inter-plant, job-work and subcontractor movement to reconcile",
+            "Over-dimensional machinery and equipment with permit requirements",
+            "Finished-goods despatch competing for the same yard and manpower"
+        ],
+        how: [
+            [
+                "Inbound to the production plan",
+                "Milk runs and scheduled pickups from your supplier cluster, sequenced to the production plan rather than to whichever vehicle is free, with exceptions flagged before the line is affected."
+            ],
+            [
+                "Inter-plant and job-work movement",
+                "Movement between units and subcontractors tracked against challans, so material out and material back reconcile without a month-end hunt."
+            ],
+            [
+                "Plant equipment and ODC moves",
+                "Site-surveyed movement of machinery and over-dimensional loads, with permits, lifting arrangements and access confirmed before the vehicle is scheduled."
+            ],
+            [
+                "Finished-goods distribution",
+                "Despatch planning and multi-drop distribution to dealers, distributors and institutional buyers, with proof of delivery returned against each invoice."
+            ]
+        ],
+        services: [
+            "specialised-cargo-handling",
+            "transportation-distribution",
+            "warehousing",
+            "procurement"
+        ]
+    },
+    {
+        slug: "electronics-technology",
+        title: "Electronics & Technology",
+        fullTitle: "Electronics & Technology",
+        icon: "chip",
+        teaser: "High-value, fragile and serial-tracked movement for devices, components and IT hardware.",
+        heroSub: "Cargo where the value per kilo is high, the handling tolerance is low, and every unit has a serial number somebody will ask about.",
+        intro: [
+            "Electronics logistics concentrates risk into small, expensive boxes. Static, moisture, vibration and a single careless drop all write off stock that a general carrier would treat as another carton, and the loss is rarely visible until the customer opens it.",
+            "Annantha handles electronics and IT hardware with ESD-aware packing, serial-level tracking and a documented condition record at every transfer, across new despatch, deployment to sites, and the repair and return flows that most providers treat as an afterthought."
+        ],
+        challenges: [
+            "High value per consignment, with pilferage and damage exposure",
+            "Static, moisture and vibration sensitivity in transit and storage",
+            "Serial and IMEI-level tracking demanded by finance and warranty teams",
+            "Short product cycles that turn slow stock into written-down stock",
+            "Heavy repair, replacement and return volumes running against the forward flow"
+        ],
+        how: [
+            [
+                "Protective handling",
+                "ESD-aware packing, moisture barriers and cushioned, braced loading for sensitive boards, devices and instruments, with impact indicators where the cargo justifies them."
+            ],
+            [
+                "Serial-level traceability",
+                "Serial, IMEI or asset tags captured at receipt, storage and despatch, so warranty, finance and audit queries resolve from the record instead of from memory."
+            ],
+            [
+                "Secure, insured movement",
+                "Sealed handling, escorted movement where value requires it, and a signed, photographed handover at each transfer point."
+            ],
+            [
+                "Returns and repair flows",
+                "Collection, grading, routing to repair and redeployment or disposal, with each unit tracked through the loop rather than disappearing into it."
+            ]
+        ],
+        services: [
+            "courier-express",
+            "reverse-logistics",
+            "warehousing",
+            "specialised-cargo-handling"
         ]
     },
     {
@@ -1203,7 +1312,7 @@ const industries = [
         fullTitle: "Agriculture & Food Processing",
         icon: "leaf",
         teaser: "Cold chain and bulk movement for perishables, processed food and agri commodities.",
-        heroSub: "Moving product that is losing shelf life from the moment it is harvested — with the temperature chain and the speed to match.",
+        heroSub: "Moving product that is losing shelf life from the moment it is harvested, with the temperature chain and the speed to match.",
         intro: [
             "Agricultural and food logistics is a race against spoilage. Every hour at an incorrect temperature, every extra handling point and every delay at a loading dock converts directly into reduced shelf life and rejected consignments.",
             "Annantha supports the sector with temperature-controlled storage and transport, bulk commodity movement and distribution to processors, institutional buyers and the retail channel."
@@ -1257,14 +1366,14 @@ const services = [
         title: "Freight Forwarding",
         icon: "plane",
         teaser: "Air, ocean, road and rail freight with customs clearance and door-to-door documentation.",
-        heroSub: "Move cargo across borders and across the country on the mode that fits your cost and transit window — with the paperwork handled for you.",
+        heroSub: "Move cargo across borders and across the country on the mode that fits your cost and transit window, with the paperwork handled for you.",
         intro: [
-            "Freight forwarding is where most supply chains quietly lose money: the wrong mode, an avoidable demurrage charge, a document rejected at the port. Annantha manages the whole movement as one job — booking, consolidation, customs, carriage and final delivery — so you deal with one coordinator instead of four intermediaries.",
+            "Freight forwarding is where most supply chains quietly lose money: the wrong mode, an avoidable demurrage charge, a document rejected at the port. Annantha manages the whole movement as one job (booking, consolidation, customs, carriage and final delivery) so you deal with one coordinator instead of four intermediaries.",
             "We are mode-neutral by design. If sea freight saves you 40% and your stock cover allows it, we will say so. If an urgent line-down situation needs air charter, we will arrange it the same day. The recommendation follows your commercial need, not a carrier commission."
         ],
         capabilities: [
-            "Air freight — express, standard and charter",
-            "Ocean freight — FCL, LCL and break-bulk",
+            "Air freight: express, standard and charter",
+            "Ocean freight: FCL, LCL and break-bulk",
             "Road and rail freight across India",
             "Customs clearance and documentation",
             "Cargo insurance arrangement",
@@ -1276,7 +1385,7 @@ const services = [
             {
                 heading: "Mode selection that is actually costed",
                 paras: [
-                    "Every quotation we issue compares the realistic options side by side — landed cost, transit time and risk — rather than returning a single number. For a Jaipur exporter shipping to the Gulf, that might mean weighing an LCL consolidation against a part-charter airfreight slot during peak season.",
+                    "Every quotation we issue compares the realistic options side by side on landed cost, transit time and risk, rather than returning a single number. For a Jaipur exporter shipping to the Gulf, that might mean weighing an LCL consolidation against a part-charter airfreight slot during peak season.",
                     "Where volumes justify it, we consolidate shipments from multiple suppliers into a single container, which typically removes a meaningful share of per-shipment handling cost."
                 ]
             },
@@ -1317,18 +1426,18 @@ const services = [
             ],
             [
                 "Can you consolidate shipments from several of our suppliers?",
-                "We do this routinely. Cargo is collected from each supplier, consolidated at our facility, and moved as a single shipment — which reduces both freight and handling cost."
+                "We do this routinely. Cargo is collected from each supplier, consolidated at our facility, and moved as a single shipment, which reduces both freight and handling cost."
             ],
             [
                 "What happens if a shipment is delayed at port?",
-                "Your coordinator flags it with the reason and a revised ETA, and we work the exception — re-booking, priority clearance or alternate routing — rather than waiting for you to chase."
+                "Your coordinator flags it with the reason and a revised ETA, and we work the exception (re-booking, priority clearance or alternate routing) rather than waiting for you to chase."
             ]
         ],
         industries: [
-            "fmcg",
+            "manufacturing-industrial",
+            "electronics-technology",
             "oil-gas",
-            "automotive-engineering",
-            "ecommerce-retail"
+            "fmcg"
         ]
     },
     {
@@ -1336,9 +1445,9 @@ const services = [
         title: "Warehousing Solutions",
         icon: "warehouse",
         teaser: "Secure short and long-term storage with real inventory discipline and multi-city space.",
-        heroSub: "Storage that behaves like a working part of your supply chain — not a room where stock goes missing.",
+        heroSub: "Storage that behaves like a working part of your supply chain, not a room where stock goes missing.",
         intro: [
-            "A warehouse is only useful if you can trust the number on the screen. Annantha runs storage with proper inbound checks, location-wise putaway, cycle counts and documented dispatch — so stock on paper matches stock on the floor, and your team stops making decisions on bad data.",
+            "A warehouse is only useful if you can trust the number on the screen. Annantha runs storage with proper inbound checks, location-wise putaway, cycle counts and documented dispatch, so stock on paper matches stock on the floor, and your team stops making decisions on bad data.",
             "We offer both dedicated space for steady volumes and shared, pay-for-what-you-use space for businesses with seasonal peaks. For most growing companies, starting shared and converting to dedicated once volumes stabilise is the cheaper path."
         ],
         capabilities: [
@@ -1396,7 +1505,7 @@ const services = [
             ],
             [
                 "Will we be able to see our stock position?",
-                "Yes — you receive stock, ageing and movement reports on an agreed cycle, and we can align the format to whatever your ERP or accounts team already uses."
+                "Yes, you receive stock, ageing and movement reports on an agreed cycle, and we can align the format to whatever your ERP or accounts team already uses."
             ],
             [
                 "Do you handle order fulfilment, or only storage?",
@@ -1415,7 +1524,7 @@ const services = [
         title: "Transportation & Distribution",
         icon: "truck",
         teaser: "FTL, PTL and last-mile distribution with routing built around delivery windows.",
-        heroSub: "Surface movement across India — full loads, part loads and multi-drop distribution, planned to hit the window rather than just the city.",
+        heroSub: "Surface movement across India: full loads, part loads and multi-drop distribution, planned to hit the window rather than just the city.",
         intro: [
             "Transportation is the most visible part of logistics and the easiest to get wrong. Annantha operates full truckload, part truckload and multi-drop distribution with routing designed around when your customer needs the goods, not just where they are.",
             "Our fleet access combines contracted vehicles for committed lanes with a vetted partner network for coverage and peak capacity. That mix keeps rates competitive without leaving you without a vehicle on a Monday morning."
@@ -1434,14 +1543,14 @@ const services = [
             {
                 heading: "Routing planned, not improvised",
                 paras: [
-                    "Multi-drop routes are sequenced before dispatch using delivery windows, unloading time and realistic road conditions — which is what separates a route that finishes by 4 PM from one that strands the last three drops to the next morning.",
+                    "Multi-drop routes are sequenced before dispatch using delivery windows, unloading time and realistic road conditions, which is what separates a route that finishes by 4 PM from one that strands the last three drops to the next morning.",
                     "For regular distribution we build a fixed route plan with named vehicles and drivers, so your customers see the same crew and your dock knows what to expect."
                 ]
             },
             {
                 heading: "Capacity when the market is tight",
                 paras: [
-                    "Vehicle availability tightens predictably — festive season, quarter close, harvest movement. We plan committed capacity on your core lanes ahead of these peaks instead of bidding for trucks on the spot market when rates have already doubled.",
+                    "Vehicle availability tightens predictably: festive season, quarter close, harvest movement. We plan committed capacity on your core lanes ahead of these peaks instead of bidding for trucks on the spot market when rates have already doubled.",
                     "Where a lane is genuinely constrained, we tell you early and offer the alternative, rather than confirming a vehicle that does not exist."
                 ]
             }
@@ -1496,7 +1605,7 @@ const services = [
         teaser: "Temperature-controlled storage and transport with continuous monitoring and audit-ready records.",
         heroSub: "An unbroken temperature chain for pharmaceuticals, food and any product whose value depends on staying cold.",
         intro: [
-            "In cold chain, the product either arrived within range or it did not — and if you cannot prove which, regulators and customers will assume the worst. Annantha runs temperature-controlled storage and movement with continuous monitoring, documented excursion handling and records you can hand to an auditor without caveats.",
+            "In cold chain, the product either arrived within range or it did not, and if you cannot prove which, regulators and customers will assume the worst. Annantha runs temperature-controlled storage and movement with continuous monitoring, documented excursion handling and records you can hand to an auditor without caveats.",
             "We handle chilled, frozen and controlled-ambient ranges, and we plan for the failure cases: back-up power at the facility, pre-cooled vehicles, contingency routing and defined action when a reading drifts."
         ],
         capabilities: [
@@ -1514,14 +1623,14 @@ const services = [
                 heading: "Monitoring that produces evidence",
                 paras: [
                     "Data loggers record temperature through storage and transit, and the log travels with the consignment. On delivery you receive the full temperature history for that shipment, not a generic certificate.",
-                    "Readings outside range trigger an alert to the control desk during the movement — the point at which something can still be done — rather than appearing in a report a week later."
+                    "Readings outside range trigger an alert to the control desk during the movement, while something can still be done, rather than appearing in a report a week later."
                 ]
             },
             {
                 heading: "Planning for the failure cases",
                 paras: [
                     "Vehicles are pre-cooled before loading, because loading cold product into a warm container undoes the chain in the first twenty minutes. Facilities carry back-up power. Loading bays are managed to keep door-open time short.",
-                    "Where a route genuinely carries risk — long transit, difficult terrain, unreliable power at destination — we design around it with insulated packaging and staged handover rather than hoping the reefer holds."
+                    "Where a route genuinely carries risk (long transit, difficult terrain, unreliable power at destination) we design around it with insulated packaging and staged handover rather than hoping the reefer holds."
                 ]
             }
         ],
@@ -1550,7 +1659,7 @@ const services = [
         faqs: [
             [
                 "What happens if the temperature goes out of range in transit?",
-                "An alert reaches our control desk, we act on it during the movement, and the excursion is documented with its cause, duration and the action taken — so you can make a proper product decision rather than guessing."
+                "An alert reaches our control desk, we act on it during the movement, and the excursion is documented with its cause, duration and the action taken, so you can make a proper product decision rather than guessing."
             ],
             [
                 "Do you provide the temperature records with each delivery?",
@@ -1558,7 +1667,7 @@ const services = [
             ],
             [
                 "Can you handle small quantities that do not fill a reefer?",
-                "Yes — through validated insulated packaging and gel-pack solutions for smaller consignments, and through shared reefer movements on regular lanes."
+                "Yes, through validated insulated packaging and gel-pack solutions for smaller consignments, and through shared reefer movements on regular lanes."
             ]
         ],
         industries: [
@@ -1569,13 +1678,92 @@ const services = [
         ]
     },
     {
+        slug: "specialised-cargo-handling",
+        title: "Specialised Cargo Handling",
+        icon: "crane",
+        teaser: "Oversized, fragile, hazardous and high-value consignments that will not fit a standard load.",
+        heroSub: "Cargo that needs a plan before it needs a vehicle: project loads, delicate equipment, regulated goods and anything a general carrier would rather not touch.",
+        intro: [
+            "Most freight is a pallet in a truck. Specialised cargo is everything else: a machine too wide for a standard body, an instrument that fails on vibration, a drum that carries a hazard class, a consignment whose value makes the route a security question. These do not fail at the driving. They fail at the survey nobody did, the permit nobody applied for and the crane that arrived an hour after the slot closed.",
+            "Annantha plans these movements backwards from the unloading point. We survey the site, confirm access, dimensions and lifting arrangements, select the body type and securing method, obtain the permits, and only then schedule the vehicle. The quotation reflects that plan rather than a per-kilometre rate that collapses on the first obstacle."
+        ],
+        capabilities: [
+            "Over-dimensional and project cargo movement",
+            "Fragile and vibration-sensitive equipment",
+            "Hazardous and regulated cargo (with correct classification)",
+            "High-value consignments with escorted movement",
+            "Site survey, route survey and access assessment",
+            "Crane, forklift and hydraulic equipment coordination",
+            "Custom crating, bracing and lashing",
+            "Permits, escorts and statutory clearances"
+        ],
+        sections: [
+            {
+                heading: "The survey comes before the quotation",
+                paras: [
+                    "For anything outside standard dimensions we survey both ends before committing to a rate. Gate width, turning radius, floor loading, overhead clearance, lift capacity and the realistic working window at the destination all change the plan, and all of them are cheaper to discover on a survey than on delivery day.",
+                    "The route is checked the same way: height restrictions, bridge limits, permitted hours and the state boundaries where an over-dimensional permit is required. Where a night movement or a police escort is mandated, it is arranged as part of the job rather than raised as a surprise."
+                ]
+            },
+            {
+                heading: "Packing and securing specified per consignment",
+                paras: [
+                    "Securing is specified for the cargo, not the vehicle. Vibration-sensitive instruments move on shock-absorbing mounts with tilt and impact indicators. Machined surfaces get VCI protection and custom crating. Hazardous goods are classified, labelled and segregated to the applicable rules, with the documentation prepared before loading.",
+                    "Every movement is photographed at load and at delivery. For high-value cargo we add sealed handling, a named custodian and a signed handover at each transfer, which is the only record that holds up when a claim is argued months later."
+                ]
+            }
+        ],
+        specs: [
+            [
+                "Cargo types",
+                "ODC, project, fragile, hazardous, high-value and equipment"
+            ],
+            [
+                "Planning",
+                "Site survey, route survey and written movement plan"
+            ],
+            [
+                "Equipment",
+                "Flatbed, low-bed, hydraulic axles, cranes and forklifts"
+            ],
+            [
+                "Compliance",
+                "ODC permits, escorts and hazard classification"
+            ],
+            [
+                "Evidence",
+                "Photographic record at load and delivery, sealed handover"
+            ]
+        ],
+        faqs: [
+            [
+                "How far in advance do you need to plan an over-dimensional move?",
+                "For a permit-bearing ODC movement, plan on one to three weeks depending on the states crossed. Fragile or high-value moves inside normal dimensions can usually be arranged within a few days of the site survey."
+            ],
+            [
+                "Do you handle hazardous cargo?",
+                "Yes, where the goods are correctly classified and the required licences are in place. We confirm classification, packaging group and documentation before accepting the consignment rather than at the check post."
+            ],
+            [
+                "Who is responsible if the equipment is damaged in transit?",
+                "The movement is insured, and the photographic record at load and delivery establishes condition at each point. That evidence is what makes a claim payable instead of disputed."
+            ]
+        ],
+        industries: [
+            "manufacturing-industrial",
+            "oil-gas",
+            "automotive-engineering",
+            "bfsi"
+        ]
+    },
+    {
         slug: "courier-express",
         title: "Courier & Express Services",
         icon: "package",
         teaser: "Domestic and international express for documents, samples and time-critical parcels.",
         heroSub: "Time-definite movement for the consignments that cannot wait for the next scheduled truck.",
         intro: [
-            "Some shipments are small and still urgent — a tender document, a replacement part that has a line stopped, a sample a customer is waiting on. Annantha runs domestic and international express with a committed delivery window and a person you can call about it.",
+            "Some shipments are small and still urgent: a tender document, a replacement part that has a line stopped, a sample a customer is waiting on. Annantha runs domestic and international express with a committed delivery window and a person you can call about it.",
             "Volume customers get account-based billing and a single monthly invoice instead of paying counter rates per consignment, which usually produces a visible saving within the first quarter."
         ],
         capabilities: [
@@ -1599,7 +1787,7 @@ const services = [
             {
                 heading: "Built for regular, repeat volume",
                 paras: [
-                    "For businesses shipping daily — e-commerce sellers, distributors, service companies moving spares — we set up an account with agreed rates, consolidated billing and a reconciliation report.",
+                    "For businesses shipping daily (e-commerce sellers, distributors, service companies moving spares) we set up an account with agreed rates, consolidated billing and a reconciliation report.",
                     "Returns and undelivered consignments are handled as a defined flow rather than left to accumulate at a branch."
                 ]
             }
@@ -1641,10 +1829,10 @@ const services = [
             ]
         ],
         industries: [
-            "bfsi",
+            "electronics-technology",
             "ecommerce-retail",
-            "pharma-healthcare",
-            "automotive-engineering"
+            "bfsi",
+            "pharma-healthcare"
         ]
     },
     {
@@ -1652,10 +1840,10 @@ const services = [
         title: "Reverse Logistics",
         icon: "refresh",
         teaser: "Returns, repairs, replacements, recalls and disposal managed as a controlled flow.",
-        heroSub: "The journey back, run with the same discipline as the journey out — so returns stop being a cost you cannot see.",
+        heroSub: "The journey back, run with the same discipline as the journey out, so returns stop being a cost you cannot see.",
         intro: [
             "Most businesses measure outbound logistics closely and treat returns as an afterthought. That is where the leakage sits: unrecovered goods, unresolved credit notes, stock that is technically returned but physically untraceable. Annantha runs reverse flows with the same documentation discipline as forward movement.",
-            "Every returned unit is picked up against a reference, inspected, graded and routed — back to sellable stock, to repair, to the supplier, or to compliant disposal — with the outcome recorded so your finance team can close the loop."
+            "Every returned unit is picked up against a reference, inspected, graded and routed back to sellable stock, to repair, to the supplier, or to compliant disposal, with the outcome recorded so your finance team can close the loop."
         ],
         capabilities: [
             "Customer and channel returns pickup",
@@ -1671,7 +1859,7 @@ const services = [
             {
                 heading: "Disposition decided on evidence",
                 paras: [
-                    "Returned goods are inspected and graded against criteria you define — resellable, repairable, scrap — with photographs attached to the record. That removes the dispute that otherwise follows every return claim.",
+                    "Returned goods are inspected and graded against criteria you define (resellable, repairable, scrap) with photographs attached to the record. That removes the dispute that otherwise follows every return claim.",
                     "Items that can go straight back into sellable stock do so quickly, which is where most of the recoverable value in a returns programme actually sits."
                 ]
             },
@@ -1679,7 +1867,7 @@ const services = [
                 heading: "Recalls executed under time pressure",
                 paras: [
                     "A recall is a logistics problem with a regulatory deadline. We work from batch and lot references to locate affected stock across the chain, pull it back, and produce the reconciliation that proves what was recovered.",
-                    "Because the same team already handles your forward flow, we know where the stock went — which is the hard part of any recall."
+                    "Because the same team already handles your forward flow, we know where the stock went, which is the hard part of any recall."
                 ]
             }
         ],
@@ -1716,14 +1904,14 @@ const services = [
             ],
             [
                 "What happens to goods that cannot be resold?",
-                "They are routed to repair, returned to the supplier, or sent for compliant disposal — whichever your policy specifies — and the outcome is recorded."
+                "They are routed to repair, returned to the supplier, or sent for compliant disposal, whichever your policy specifies, and the outcome is recorded."
             ]
         ],
         industries: [
             "ecommerce-retail",
+            "electronics-technology",
             "fmcg",
-            "automotive-engineering",
-            "pharma-healthcare"
+            "automotive-engineering"
         ]
     },
     {
@@ -1731,10 +1919,10 @@ const services = [
         title: "Procurement Solutions",
         icon: "cart",
         teaser: "Sourcing, negotiation and purchase execution that lands at your dock on time.",
-        heroSub: "Buying handled as part of the supply chain — because a good price on material that arrives late is not a saving.",
+        heroSub: "Buying handled as part of the supply chain, because a good price on material that arrives late is not a saving.",
         intro: [
             "Procurement and logistics are usually run by different teams with different incentives, which is how a company ends up paying air freight to rescue a purchase that was placed to hit a price target. Annantha runs both, so sourcing decisions carry their delivery consequences with them.",
-            "We source, compare, negotiate and execute the purchase, then move the material through our own network — giving you one accountable party from supplier gate to your floor."
+            "We source, compare, negotiate and execute the purchase, then move the material through our own network, giving you one accountable party from supplier gate to your floor."
         ],
         capabilities: [
             "Supplier identification and evaluation",
@@ -1750,7 +1938,7 @@ const services = [
             {
                 heading: "Sourcing with the landed cost in view",
                 paras: [
-                    "A comparison that stops at unit price is incomplete. We evaluate suppliers on landed cost — price, freight, packaging, taxes, lead time and the working capital tied up in the resulting stock — which quite often reverses the apparent ranking.",
+                    "A comparison that stops at unit price is incomplete. We evaluate suppliers on landed cost: price, freight, packaging, taxes, lead time and the working capital tied up in the resulting stock. That quite often reverses the apparent ranking.",
                     "Supplier evaluation includes the practical checks: can they hold the lead time, do they have capacity at your peak, will they take a return."
                 ]
             },
@@ -1758,7 +1946,7 @@ const services = [
                 heading: "Follow-up as a discipline",
                 paras: [
                     "Most purchase delays are not surprises; they are known a week in advance by someone who did not escalate. We follow up against the committed dispatch date and raise the exception early, with an alternative where one exists.",
-                    "Material is verified for quality and quantity before it leaves the supplier where the value justifies it — which is far cheaper than discovering the problem after it has been freighted across the country."
+                    "Material is verified for quality and quantity before it leaves the supplier where the value justifies it, which is far cheaper than discovering the problem after it has been freighted across the country."
                 ]
             }
         ],
@@ -1787,7 +1975,7 @@ const services = [
         faqs: [
             [
                 "Do you buy on your account or ours?",
-                "Either model works. We can act as your purchasing agent against your account, or buy and supply on our own account — whichever suits your finance structure."
+                "Either model works. We can act as your purchasing agent against your account, or buy and supply on our own account, whichever suits your finance structure."
             ],
             [
                 "How do you demonstrate savings?",
@@ -1799,10 +1987,10 @@ const services = [
             ]
         ],
         industries: [
-            "oil-gas",
+            "manufacturing-industrial",
+            "ecommerce-retail",
             "automotive-engineering",
-            "fmcg",
-            "bfsi"
+            "fmcg"
         ]
     },
     {
@@ -1813,7 +2001,7 @@ const services = [
         heroSub: "One team holding your transporters, suppliers and service partners to the same standard.",
         intro: [
             "Companies that have grown by adding vendors one at a time usually end up with twenty relationships, no comparable performance data and no idea which ones are actually costing them money. Annantha takes over vendor administration and runs it to a single standard.",
-            "That means documented onboarding, verified compliance, measured performance and a periodic review that results in decisions — renegotiate, replace or consolidate — rather than a report nobody acts on."
+            "That means documented onboarding, verified compliance, measured performance and a periodic review that results in decisions (renegotiate, replace or consolidate) rather than a report nobody acts on."
         ],
         capabilities: [
             "Vendor identification and onboarding",
@@ -1829,7 +2017,7 @@ const services = [
             {
                 heading: "Performance you can compare",
                 paras: [
-                    "Each vendor is scored on the same measures — on-time performance, damage and shortage rate, documentation accuracy, responsiveness and billing correctness. Comparable scores are what make a renegotiation conversation possible.",
+                    "Each vendor is scored on the same measures: on-time performance, damage and shortage rate, documentation accuracy, responsiveness and billing correctness. Comparable scores are what make a renegotiation conversation possible.",
                     "Scorecards are shared with the vendors themselves. Most performance problems improve once a supplier knows they are being measured on something specific."
                 ]
             },
@@ -1874,7 +2062,7 @@ const services = [
             ],
             [
                 "Can this cover non-logistics vendors?",
-                "Yes — the same onboarding, compliance and performance framework applies to suppliers and service partners generally."
+                "Yes, the same onboarding, compliance and performance framework applies to suppliers and service partners generally."
             ]
         ],
         industries: [
@@ -1892,7 +2080,7 @@ const services = [
         heroSub: "Packed lubricants and oils moved by crews who understand leakage, stacking limits and dangerous-goods paperwork.",
         intro: [
             "Lubricants look like ordinary packaged freight until something leaks. Drums, pails and packs carry specific stacking, segregation and handling requirements, and a single damaged container can contaminate an entire load and the vehicle with it.",
-            "Annantha handles lubricant movement as a specialised flow — correct vehicle selection, trained loading crews, spill-aware handling and the documentation that regulated products require."
+            "Annantha handles lubricant movement as a specialised flow: correct vehicle selection, trained loading crews, spill-aware handling and the documentation that regulated products require."
         ],
         capabilities: [
             "Drum, pail, pack and bulk-pack movement",
@@ -1908,7 +2096,7 @@ const services = [
             {
                 heading: "Handling that prevents the loss",
                 paras: [
-                    "Loading crews are trained on stacking limits, drum orientation and securing — the three things that cause most in-transit lubricant damage. Vehicles are inspected for contamination before loading, because residue from a previous load is a real risk with oils.",
+                    "Loading crews are trained on stacking limits, drum orientation and securing, the three things that cause most in-transit lubricant damage. Vehicles are inspected for contamination before loading, because residue from a previous load is a real risk with oils.",
                     "Where a consignment mixes grades or includes products with segregation requirements, the load plan reflects it rather than treating every carton the same."
                 ]
             },
@@ -1969,7 +2157,7 @@ const services = [
         teaser: "Secure ATM shifting, installation support and sensitive asset movement for BFSI.",
         heroSub: "High-value, high-sensitivity movement handled with the security protocol and documentation that banking operations require.",
         intro: [
-            "Moving an ATM is not a furniture job. The machine is heavy, sensitive, expensive and part of a regulated banking estate — and the site it is going into usually has access constraints that only become apparent on arrival.",
+            "Moving an ATM is not a furniture job. The machine is heavy, sensitive, expensive and part of a regulated banking estate, and the site it is going into usually has access constraints that only become apparent on arrival.",
             "Annantha handles ATM shifting, installation support and the associated secure movement for banks, white-label operators and their service partners, with site surveys, trained crews and a documented chain of custody at every handover."
         ],
         capabilities: [
@@ -2043,10 +2231,9 @@ const getService = (slug)=>services.find((s)=>s.slug === slug);
 }),"[project]/src/content/site.ts [app-rsc] (ecmascript)",((__turbopack_context__) => {
 
 
-/**
- * Company details, sourced from the Annantha brand deck.
- * Change anything here and it updates across every page.
- */ __turbopack_context__.s([
+__turbopack_context__.s([
+    "extendedCapabilities",
+    ()=>extendedCapabilities,
     "hero",
     ()=>hero,
     "process",
@@ -2072,33 +2259,34 @@ const site = {
     whatsapp: "917255782940",
     email: "info@annantha.com",
     addressLine: "L-25 Radha Vihar, New Sanganer Road",
-    addressCity: "Jaipur, Rajasthan – 302019",
+    addressCity: "Jaipur, Rajasthan 302019",
     locality: "Jaipur",
     region: "Rajasthan",
     postalCode: "302019",
     country: "IN",
     founder: "Vijay Kumar",
     founderRole: "Founder",
-    hours: "24/7 operations · Office: Mon–Sat, 9:30 AM – 7:00 PM",
+    hours: "24/7 operations · Office: Mon to Sat, 9:30 AM to 7:00 PM",
+    /** Company profile PDF, served from /public. */ brochure: "/annantha-company-profile.pdf",
     linkedin: "https://www.linkedin.com/company/annantha",
     facebook: "https://www.facebook.com/annantha",
     instagram: "https://www.instagram.com/annantha"
 };
 const hero = {
-    h1Top: "End-to-End Logistics",
-    h1Mid: "& Supply Chain",
-    h1Accent: "Solutions",
-    kicker: "One Partner. Complete Logistics Solutions.",
-    body: "From procurement to delivery, we simplify your entire supply chain with " + "reliable, efficient and customised logistics solutions — built around " + "how your business actually runs."
+    h1Top: "The future moves.",
+    h1Accent: "We help move it.",
+    kicker: "Moving goods. Connecting possibilities.",
+    body: "Businesses are constantly evolving. Their supply chains should be ready to " + "move with them. Whether it is cargo transportation, warehousing or a more " + "complex logistics requirement, Annantha is here to help create a more " + "connected way forward.",
+    /** Keeps the search-visible keywords in the panel under the headline. */ sub: "End-to-end logistics and supply chain solutions, from Jaipur across India."
 };
 const stats = [
     {
-        num: 10,
+        num: 11,
         suffix: "+",
         label: "Logistics services under one roof"
     },
     {
-        num: 8,
+        num: 10,
         suffix: "+",
         label: "Industries served across India"
     },
@@ -2116,11 +2304,11 @@ const stats = [
 const why = [
     [
         "End-to-End Supply Chain Management",
-        "Procurement, storage, movement and returns handled by one accountable partner — no gaps between vendors, no finger-pointing."
+        "Procurement, storage, movement and returns handled by one accountable partner. No gaps between vendors, no finger-pointing."
     ],
     [
         "Customised Logistics Solutions",
-        "Networks, routes and SLAs designed around your product, your seasonality and your customers — not forced into a standard template."
+        "Networks, routes and SLAs designed around your product, your seasonality and your customers, not forced into a standard template."
     ],
     [
         "Reliable & Secure Cargo Handling",
@@ -2142,7 +2330,7 @@ const why = [
 const process = [
     [
         "Understand",
-        "We map your current flow — volumes, lanes, pain points and cost per shipment — before proposing anything."
+        "We map your current flow (volumes, lanes, pain points and cost per shipment) before proposing anything."
     ],
     [
         "Design",
@@ -2164,6 +2352,41 @@ const trust = [
     "Pan-India partner network",
     "Documented SOPs per account",
     "Transparent, single-invoice billing"
+];
+const extendedCapabilities = [
+    {
+        icon: "cart",
+        title: "Procurement Support",
+        text: "Sourcing, vendor negotiation and purchase coordination, so material arrives on the schedule your production or sales plan assumes.",
+        href: "/services/procurement"
+    },
+    {
+        icon: "users",
+        title: "Vendor Management",
+        text: "Onboarding, compliance tracking and performance measurement across your logistics vendors, with one scorecard instead of eight relationships.",
+        href: "/services/vendor-management"
+    },
+    {
+        icon: "layers",
+        title: "Inventory Management",
+        text: "Stock accuracy, ageing visibility, reorder triggers and FEFO or FIFO discipline, so you hold what sells and stop funding what does not."
+    },
+    {
+        icon: "route",
+        title: "Distribution Management",
+        text: "Network design, stocking-point placement and replenishment planning across regions, built around delivery windows rather than vehicle availability."
+    },
+    {
+        icon: "headset",
+        title: "Shipment Coordination",
+        text: "A named coordinator running bookings, handovers, documentation and exception calls across every leg, so chasing stops being your team's job."
+    },
+    {
+        icon: "atm",
+        title: "Equipment & ATM Movement",
+        text: "Site-surveyed movement, installation support and escorted handling for ATMs, machinery and other equipment that will not fit in a standard load.",
+        href: "/services/atm-movement"
+    }
 ];
 }),"[project]/src/lib/schema.tsx [app-rsc] (ecmascript)",((__turbopack_context__) => {
 
@@ -2214,7 +2437,7 @@ const organisationSchema = {
         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].facebook,
         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$content$2f$site$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["site"].instagram
     ],
-    description: "End-to-end logistics and supply chain solutions: freight forwarding, warehousing, " + "transportation, cold chain, courier, reverse logistics, procurement and vendor management."
+    description: "End-to-end logistics and supply chain solutions: freight forwarding, warehousing, " + "transportation, cold chain, specialised cargo handling, courier, reverse logistics, " + "procurement and vendor management."
 };
 function breadcrumbSchema(crumbs) {
     return {
@@ -2288,12 +2511,12 @@ function JsonLd({ data }) {
                 }
             }, n, false, {
                 fileName: "[project]/src/lib/schema.tsx",
-                lineNumber: 95,
+                lineNumber: 96,
                 columnNumber: 9
             }, this))
     }, void 0, false, {
         fileName: "[project]/src/lib/schema.tsx",
-        lineNumber: 93,
+        lineNumber: 94,
         columnNumber: 5
     }, this);
 }

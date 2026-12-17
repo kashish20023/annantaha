@@ -26,7 +26,7 @@ const points: [IconName, string, string][] = [
   [
     "route",
     "Milestone visibility",
-    "Booking, pickup, transit, out-for-delivery and POD — with timestamps and digital proof of delivery on completion.",
+    "Booking, pickup, transit, out-for-delivery and POD, with timestamps and digital proof of delivery on completion.",
   ],
   [
     "phone",

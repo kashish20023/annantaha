@@ -15,7 +15,7 @@ export default function TopBar() {
             <Icon name="mail" className="h-3.5 w-3.5 text-orange" />
             {site.email}
           </a>
-          <span className="font-head text-[0.72rem] tracking-[0.1em] text-sand uppercase max-sm:hidden">
+          <span className="font-head text-[0.72rem] font-semibold tracking-[0.14em] text-amber uppercase max-sm:hidden">
             {site.tagline}
           </span>
         </div>

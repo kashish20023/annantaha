@@ -94,7 +94,7 @@ export default async function IndustryPage({ params }: Params) {
         </div>
       </Section>
 
-      <Section tone="ivory">
+      <Section tone="tint">
         <SectionHead center eyebrow="Services used" title="The services behind this sector" />
         <div className="grid gap-6.5 sm:grid-cols-2 lg:grid-cols-4">
           {linkedServices.map((s, n) => (

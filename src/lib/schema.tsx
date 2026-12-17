@@ -23,7 +23,8 @@ export const organisationSchema = {
   sameAs: [site.linkedin, site.facebook, site.instagram],
   description:
     "End-to-end logistics and supply chain solutions: freight forwarding, warehousing, " +
-    "transportation, cold chain, courier, reverse logistics, procurement and vendor management.",
+    "transportation, cold chain, specialised cargo handling, courier, reverse logistics, " +
+    "procurement and vendor management.",
 };
 
 export function breadcrumbSchema(crumbs: { label: string; href?: string }[]) {
